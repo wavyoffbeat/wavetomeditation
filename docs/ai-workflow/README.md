@@ -25,6 +25,7 @@ Wave To Meditate 실습 프로젝트에서 AI와 함께 진행한 단계를 기�
 | 06 | 웹 구현 (계획 2–9단계) | 구현 | [06](./prompts/06_implementation.md) | [06](./reports/06_implementation.md) | [테스트 결과](./evidence/06_test-results.md) · [캡처](./evidence/06_implementation/) | 승인 대기 |
 | 07 | 구현 검증 (계획 10단계 1차) | 검증 | [07](./prompts/07_verification.md) | [07](./reports/07_verification.md) | [상세 기록](./evidence/07_verification.md) · [자료](./evidence/07_verification/) | 승인 대기 |
 | 08 | GitHub 업로드 (계획 11단계) | 배포 | [08](./prompts/08_github-upload.md) | [08](./reports/08_github-upload.md) | (보고서 안 검사 표) | 승인 · 반영 완료 |
+| 09 | GitHub Pages 흰 화면 수정 | 배포 설정 | [09](./prompts/09_pages-blank-fix.md) | [09](./reports/09_pages-blank-fix.md) | (보고서 안 검증 표) | 승인 |
 
 승인 상태 값: `승인 대기` → `승인` 또는 `보완 요청` (보완 요청이면 같은 번호 보고서에 보완 내역을 덧붙임)
 
@@ -72,3 +73,4 @@ Wave To Meditate 실습 프로젝트에서 AI와 함께 진행한 단계를 기�
 - 2026-12-06 — 07 구현 검증: Figma 동일 해상도 비교, 속성 대조, 기기 11종, 자동 검사. 구현 오류 4건(X1–X4) 수정·재검증, 회귀 테스트 추가
 - 2026-12-06 — 08 GitHub 업로드 준비: 업로드 묶음 검사, README 보강, 저장소 연결 대기
 - 2026-12-06 — 08 GitHub 반영: `main` 첫 커밋 `4aa3bd6` Push 성공 (154개 파일)
+- 2026-12-06 — 09 GitHub Pages 흰 화면 원인 확인, 배포 설정 수정 (Push 전)

@@ -7,6 +7,8 @@ Figma 시안(페이지 `WFMv2`)의 홈 · 루틴 · 설정 세 화면을 디자�
 |---|---|---|
 | ![홈](docs/ai-workflow/evidence/07_verification/visual/web_home_390x844.png) | ![루틴](docs/ai-workflow/evidence/07_verification/visual/web_routine_390x844.png) | ![설정](docs/ai-workflow/evidence/07_verification/visual/web_settings_390x844.png) |
 
+> 배포 주소: https://wavyoffbeat.github.io/wavetomeditation/
+>
 > 현재 상태: **구현·1차 검증 완료.** 남은 항목(색 대비 보정, Ghost 버튼 폭 등)은 디자인 결정 대기입니다 → [검증 보고서](docs/ai-workflow/reports/07_verification.md)
 
 ## 주요 기능
@@ -30,6 +32,12 @@ npm run dev        # → http://localhost:5173
 
 배포용 결과 확인: `npm run build` → `npm run preview` (→ http://localhost:4173)
 
+### GitHub Pages 배포
+
+`main`에 Push하면 GitHub Actions(`.github/workflows/deploy-pages.yml`)가 테스트 → `npm run build:pages` → 배포를 자동으로 합니다.
+- 처음 한 번: 저장소 **Settings → Pages → Source**를 **GitHub Actions**로 설정
+- `build:pages`는 기준 경로를 `/wavetomeditation/`로 바꿔 빌드하고, 바로 연 하위 주소(`/routine` 등)도 열리도록 `404.html`을 만듭니다
+
 | 주소 | 화면 |
 |---|---|
 | `/` | 홈 |
@@ -42,6 +50,7 @@ npm run dev        # → http://localhost:5173
 |---|---|
 | `npm run dev` | 개발 서버 |
 | `npm run build` | 타입 검사 → 계약 검사 → `dist/` 생성 |
+| `npm run build:pages` | GitHub Pages용 빌드 (기준 경로 `/wavetomeditation/`, `404.html` 포함) |
 | `npm run preview` | 빌드 결과 확인 |
 | `npm run typecheck` | TypeScript 타입 검사 (WButton 반례가 실제로 막히는지 포함) |
 | `npm run check` | 디자인 시스템 계약 검사 (원시 색·px, Atomic 직접 사용, 정의 없는 토큰, WButton 우회) |
@@ -95,6 +104,7 @@ React 19 · TypeScript 7 · Vite 8 · React Router 8 · Vitest 5 · Noto Sans KR
 | 06 | 웹 구현 | [06](docs/ai-workflow/prompts/06_implementation.md) | [06](docs/ai-workflow/reports/06_implementation.md) |
 | 07 | 구현 검증 | [07](docs/ai-workflow/prompts/07_verification.md) | [07](docs/ai-workflow/reports/07_verification.md) |
 | 08 | GitHub 업로드 | [08](docs/ai-workflow/prompts/08_github-upload.md) | [08](docs/ai-workflow/reports/08_github-upload.md) |
+| 09 | GitHub Pages 흰 화면 수정 | [09](docs/ai-workflow/prompts/09_pages-blank-fix.md) | [09](docs/ai-workflow/reports/09_pages-blank-fix.md) |
 
 ## 검증 결과 요약 (07)
 
