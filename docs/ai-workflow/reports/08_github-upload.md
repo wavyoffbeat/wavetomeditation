@@ -51,8 +51,24 @@
 
 ### 4. GitHub 반영
 
-- 상태: **대기** — 계정 연결 → 저장소 비교 → 변경 목록 보고 → 사용자 승인 → Commit · Push 순서로 진행
-- Commit · Push: 아직 하지 않음
+| 항목 | 결과 |
+|---|---|
+| 저장소 | https://github.com/wavyoffbeat/wavetomeditation |
+| 브랜치 | `main` (첫 커밋) |
+| Commit ID | `4aa3bd6539365bb8ae38b94a60c6b98b91ca5bb8` |
+| Commit 메시지 첫 줄 | `Add Wave To Meditate portfolio: web app, design system, AI workflow records` |
+| Push | **성공** — 2026-12-06 19:33:48 (KST), 일반 Push (강제 Push 없음) |
+| 원격 반영 | 로컬 `main`과 원격 추적 `origin/main`이 같은 Commit을 가리킴 ("update by push" 기록) |
+| 올라간 파일 | 154개 — 검사한 업로드 묶음과 파일 목록·내용(해시) 모두 일치, 제외 대상 0개 |
+| 삭제 · 덮어쓰기 | 없음 (빈 저장소에 첫 커밋) |
+
+### 5. 남은 문제
+
+| 항목 | 내용 | 처리 |
+|---|---|---|
+| Commit 작성자 이메일 | 개인 이메일 주소가 Commit 기록에 들어감 (GitHub noreply 주소 아님). 저장소를 공개하면 누구나 볼 수 있음 | 사용자 결정 필요. 고치려면 Commit을 다시 만들고 강제 Push 해야 함 |
+| Commit 메시지 형식 | 제목 다음 빈 줄 빠짐, 마지막 줄 `Claude-Session`이 `Cladue-Session`으로 입력됨 | 내용 이해에는 지장 없음. 고치려면 위와 같이 강제 Push 필요 |
+| 이 결과 기록 | 08 보고서의 이 결과 부분은 Push 이후에 작성해 아직 GitHub에 없음 | 다음 Commit에 포함 |
 
 ## 근거
 
@@ -70,7 +86,7 @@
 
 ## 승인 상태
 
-- 상태: **승인** (변경 목록 154개 추가 · `main` 첫 커밋 · 강제 Push 없음)
+- 상태: **승인 · 반영 완료** (변경 목록 154개 추가 · `main` 첫 커밋 · 강제 Push 없음)
 - 승인자: 사용자
 - 승인 일시: 2026-12-06 19:19 (KST)
 - 실행: 사용자 PC Git Bash에서 사용자가 직접 Commit · Push (Claude 세션은 GitHub 미연결)
