@@ -1,0 +1,102 @@
+@layer components {
+  .card-stack {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface-neutral-primary);
+    border-radius: var(--radius-container-lg) var(--radius-container-lg) 0 0;
+    padding-inline: var(--spacing-card-inset-left) var(--spacing-card-inset-right);
+    overflow: hidden;
+  }
+
+  /* 카드 아래 버튼이 없으면 아래 모서리도 둥글게 */
+  .card:last-child {
+    border-radius: var(--radius-container-lg);
+  }
+
+  .card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-inline-md);
+    padding-top: var(--spacing-card-inset-top);
+  }
+
+  .card__label {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-inline-label);
+    margin: 0;
+    font: var(--text-body-medium);
+    color: var(--foreground-accent-primary);
+  }
+
+  .card__label-dot {
+    flex: none;
+    width: var(--size-dot-sm);
+    height: var(--size-dot-sm);
+    border-radius: var(--radius-control-full);
+    background: var(--foreground-accent-primary);
+  }
+
+  .card__meta {
+    font: var(--text-body-medium);
+    color: var(--foreground-neutral-secondary);
+    text-align: right;
+  }
+
+  /* Ghost Small 버튼(높이 32)을 라벨 줄(한 줄 높이) 안에 맞춘다. 버튼 크기는 바꾸지 않는다 */
+  .card__aside-action {
+    display: flex;
+    font: var(--text-body-medium);
+    margin-block: calc((1lh - var(--size-button-height-small)) / 2);
+    margin-inline-end: calc(-1 * var(--spacing-button-inset-small));
+  }
+
+  /* ---------- 홈 카드 본문 ---------- */
+  .featured-session {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-inline-lg);
+    padding-block: var(--layout-card-featured-gap);
+  }
+
+  .featured-session__text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--layout-title-sub-gap);
+    min-width: 0;
+  }
+
+  .featured-session__title {
+    font: var(--text-title-bold);
+    color: var(--foreground-neutral-primary);
+  }
+
+  .featured-session__description {
+    font: var(--text-body-medium);
+    color: var(--foreground-neutral-secondary);
+  }
+
+  /* ---------- 카드 아이콘 원 ---------- */
+  .figure-badge {
+    position: relative;
+    flex: none;
+    width: var(--size-icon-container-default);
+    height: var(--size-icon-container-default);
+    border-radius: var(--radius-control-full);
+    background: var(--surface-brand-gradient);
+  }
+
+  .figure-badge__figure {
+    position: absolute;
+    left: var(--layout-figure-offset-x);
+    top: var(--layout-figure-offset-y);
+    max-width: none;
+  }
+}

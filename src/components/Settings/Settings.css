@@ -1,0 +1,101 @@
+@layer components {
+  .settings-group {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-group-inset-top) var(--spacing-group-inset-horizontal) var(--spacing-group-inset-bottom);
+    border-radius: var(--radius-container-lg);
+    background: var(--surface-neutral-primary);
+  }
+
+  .settings-group__label {
+    margin: 0;
+    font: var(--text-body-medium);
+    color: var(--foreground-accent-primary);
+  }
+
+  .settings-group__rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* 행 사이 구분선 (Border/Neutral/Subtle, 1px) */
+  .settings-row + .settings-row {
+    border-top: var(--size-border-default) solid var(--border-neutral-subtle);
+  }
+
+  .settings-row {
+    /* 시안에서 구분선(1px)은 행 높이 밖에 있다 → 테두리를 높이에 포함하지 않는다 */
+    box-sizing: content-box;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-inline-md);
+    min-height: var(--size-row-default);
+  }
+
+  .settings-row[data-size='comfortable'] {
+    min-height: var(--size-row-comfortable);
+  }
+
+  .settings-row[data-size='with-description'] {
+    min-height: var(--size-row-with-description);
+  }
+
+  /* 화살표 행은 행 전체가 버튼 (터치 영역 = 행 높이 44 이상) */
+  .settings-row__button {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: var(--spacing-inline-md);
+    align-self: stretch;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .settings-row__label {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: var(--spacing-stack-xxs);
+    min-width: 0;
+  }
+
+  .settings-row__button > .settings-row__title {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .settings-row__title {
+    font: var(--text-title-bold);
+    color: var(--foreground-neutral-primary);
+  }
+
+  .settings-row__description {
+    font: var(--text-caption-regular);
+    color: var(--foreground-neutral-secondary);
+  }
+
+  .settings-row__value {
+    flex: none;
+    font: var(--text-body-medium);
+    color: var(--foreground-neutral-secondary);
+  }
+
+  .settings-row__arrow {
+    display: flex;
+    flex: none;
+    width: var(--size-icon-xs);
+    height: var(--size-icon-xs);
+    color: var(--icon-neutral-secondary);
+  }
+
+  .settings-row__arrow > svg {
+    width: 100%;
+    height: 100%;
+  }
+}

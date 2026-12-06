@@ -1,0 +1,26 @@
+@layer components {
+  .status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-inline-sm);
+    min-height: var(--size-pill-height);
+    padding-block: var(--spacing-pill-inset-vertical);
+    padding-inline: var(--spacing-pill-inset-left) var(--spacing-pill-inset-right);
+    border: var(--size-border-default) solid var(--border-glass-primary);
+    border-radius: var(--radius-container-md);
+    background: var(--surface-glass-primary);
+    backdrop-filter: var(--elevation-glass-blur);
+    font: var(--text-body-medium);
+    color: var(--foreground-inverse-primary);
+    white-space: nowrap;
+  }
+
+  .status-pill__dot {
+    flex: none;
+    width: var(--size-dot-md);
+    height: var(--size-dot-md);
+    border-radius: var(--radius-control-full);
+    background: var(--status-active-primary);
+    box-shadow: var(--elevation-glow-active);
+  }
+}

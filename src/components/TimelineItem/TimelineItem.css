@@ -1,0 +1,96 @@
+@layer components {
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--layout-timeline-step-gap);
+    margin: 0;
+    padding: var(--layout-timeline-step-gap) 0 var(--layout-card-timeline-bottom);
+    list-style: none;
+  }
+
+  .timeline__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-inline-lg);
+  }
+
+  /* 단계 사이를 잇는 선: 아이콘 원 가운데 아래로 (Timeline line, Border/Neutral/Secondary) */
+  .timeline__item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: calc((var(--size-icon-container-default) - var(--size-border-emphasis)) / 2);
+    top: var(--size-icon-container-default);
+    width: var(--size-border-emphasis);
+    height: var(--layout-timeline-line-height);
+    background: var(--border-neutral-secondary);
+  }
+
+  .timeline__icon-upcoming {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: var(--size-icon-container-default);
+    height: var(--size-icon-container-default);
+    border-radius: var(--radius-control-full);
+    background: var(--surface-neutral-secondary);
+    color: var(--icon-neutral-disabled);
+  }
+
+  .timeline__icon-upcoming > svg {
+    width: var(--size-icon-sm);
+    height: var(--size-icon-sm);
+  }
+
+  .timeline__text {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: var(--spacing-stack-xxs);
+    min-width: 0;
+  }
+
+  .timeline__title {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-inline-xs);
+    font: var(--text-title-bold);
+    color: var(--foreground-neutral-primary);
+  }
+
+  .timeline__live-dot {
+    flex: none;
+    width: var(--size-dot-lg);
+    height: var(--size-dot-lg);
+    margin-top: var(--layout-live-dot-top);
+    border: var(--size-border-emphasis) solid var(--border-inverse-primary);
+    border-radius: var(--radius-control-full);
+    background: var(--status-live-primary);
+  }
+
+  .timeline__description {
+    font: var(--text-body-medium);
+    color: var(--foreground-neutral-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* 시안: 시각은 가운데 정렬이 아니라 아이콘 원 위쪽에서 10 아래 */
+  .timeline__time {
+    flex: none;
+    align-self: flex-start;
+    margin-top: var(--layout-timeline-time-top);
+    font: var(--text-body-medium);
+    color: var(--foreground-neutral-primary);
+    text-align: right;
+  }
+
+  /* 예정 항목: 글자와 아이콘은 Disabled 색 (DESIGN.md Colors) */
+  .timeline__item[data-status='upcoming'] .timeline__title,
+  .timeline__item[data-status='upcoming'] .timeline__description,
+  .timeline__item[data-status='upcoming'] .timeline__time {
+    color: var(--foreground-neutral-disabled);
+  }
+}

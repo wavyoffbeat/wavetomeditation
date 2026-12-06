@@ -1,0 +1,47 @@
+@layer components {
+  /*
+   * 이름 대응표(tokens/figma-name-map.json)에 따라 Figma 이름을 코드 토큰으로 바꿔 쓴다.
+   *   border-neutral-strong  → --border-neutral-primary
+   *   spacing-scale-05       → --spacing-switch-inset-left
+   *   radius-control-full    → --radius-control-full
+   *   Elevation/Raised/Small → --elevation-neutral-knob
+   */
+  .switch {
+    --switch-travel: calc(
+      var(--size-switch-width) - var(--size-switch-knob) - 2 * var(--spacing-switch-inset-left) - 2 *
+        var(--size-border-default)
+    );
+    position: relative;
+    flex: none;
+    width: var(--size-switch-width);
+    height: var(--size-switch-height);
+    margin: 0;
+    padding: 0;
+    border: var(--size-border-default) solid var(--border-neutral-primary);
+    border-radius: var(--radius-control-full);
+    background: var(--surface-neutral-disabled);
+    cursor: pointer;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .switch[aria-checked='true'] {
+    background: var(--surface-brand-primary);
+  }
+
+  .switch__knob {
+    position: absolute;
+    top: 50%;
+    left: var(--spacing-switch-inset-left);
+    width: var(--size-switch-knob);
+    height: var(--size-switch-knob);
+    border-radius: var(--radius-control-full);
+    background: var(--surface-neutral-primary);
+    box-shadow: var(--elevation-neutral-knob);
+    transform: translate(0, -50%);
+  }
+
+  .switch[aria-checked='true'] .switch__knob {
+    transform: translate(var(--switch-travel), -50%);
+  }
+}

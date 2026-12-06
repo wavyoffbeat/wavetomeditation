@@ -1,0 +1,14 @@
+/*
+ * CSS 계층 순서 (구현 계획 04, 6장)
+ * 뒤에 선언한 계층이 앞 계층보다 우선합니다.
+ * - tokens:      (예약) 토큰 파일은 CSS 변수 정의뿐이라 계층 밖에 두었다. 다른 규칙과 겹치지 않는다
+ * - base:        글꼴, 초기화
+ * - layout:      앱 열, 배경층, 헤더·본문·내비 배치
+ * - components:  컴포넌트
+ * - screens:     화면별 배치
+ * - transitions: (예약) 화면 전환은 ::view-transition 의사 요소라 계층 밖(styles/transitions.css)에 둔다
+ *
+ * WButton.css는 원본(WButton-code) 그대로 계층 밖에 둔다. 계층 밖 규칙이 계층 안 규칙보다 우선하므로
+ * 앱 CSS가 버튼 모양을 덮어쓸 수 없다 (WButton 계약 R1과 같은 취지).
+ */
+@layer tokens, base, layout, components, screens, transitions;

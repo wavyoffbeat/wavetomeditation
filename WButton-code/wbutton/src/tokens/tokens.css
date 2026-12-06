@@ -1,0 +1,68 @@
+/* 자동 생성 파일: scripts/build-tokens.mjs. 직접 수정하지 말고 Figma 변수를 바꾼 뒤 다시 생성할 것 */
+/* Figma file RhLtguEHZKRGEbKpZ8hR8V, local variables, exported 2026-12-06 */
+
+:root {
+  /* Atomic: 컴포넌트에서 직접 쓰지 않는다 (Figma에서도 숨김) */
+  --palette-navy-600: #0F4457;
+  --palette-navy-700: #12324A;
+  --palette-navy-750: #0C2C44;
+  --palette-navy-800: #102C40;
+  --palette-navy-900: #0A1E33;
+  --palette-teal-400: #2FD3D8;
+  --palette-teal-500: #19C6D1;
+  --palette-purple-500: #7C6CF0;
+  --palette-green-500: #3DDC84;
+  --palette-yellow-500: #FFF600;
+  --palette-slate-50: #EAF0F3;
+  --palette-slate-100: #E8EEF3;
+  --palette-slate-200: #D5DEE6;
+  --palette-slate-250: #CCD8DF;
+  --palette-slate-300: #C0D8E0;
+  --palette-slate-350: #C2CDDD;
+  --palette-slate-500: #7FA3B8;
+  --palette-slate-550: #8A99A8;
+  --palette-slate-600: #7C929F;
+  --palette-slate-700: #6B7C8C;
+  --palette-gray-400: #B9B9B9;
+  --palette-white-base: #FFFFFF;
+  --palette-white-a65: #FFFFFFA6;
+  --palette-white-a16: #FFFFFF29;
+  --palette-white-a10: #FFFFFF1A;
+  --palette-black-base: #000000;
+
+  /* Semantic: Atomic을 참조한다 */
+  --surface-neutral-primary: var(--palette-white-base);
+  --surface-neutral-secondary: var(--palette-slate-100);
+  --surface-neutral-disabled: var(--palette-slate-250);
+  --surface-brand-primary: var(--palette-teal-500);
+  --surface-glass-primary: var(--palette-white-a10);
+  --surface-inverse-primary: var(--palette-navy-800);
+  --foreground-neutral-primary: var(--palette-navy-700);
+  --foreground-neutral-secondary: var(--palette-slate-700);
+  --foreground-neutral-disabled: var(--palette-slate-550);
+  --foreground-inverse-primary: var(--palette-white-base);
+  --foreground-inverse-secondary: var(--palette-white-a65);
+  --foreground-inverse-tertiary: var(--palette-slate-300);
+  --foreground-accent-primary: var(--palette-purple-500);
+  --foreground-brand-primary: var(--palette-teal-500);
+  --icon-inverse-primary: var(--palette-white-base);
+  --icon-inverse-inactive: var(--palette-slate-500);
+  --icon-brand-primary: var(--palette-teal-400);
+  --icon-brand-secondary: var(--palette-teal-500);
+  --icon-neutral-secondary: var(--palette-slate-600);
+  --icon-neutral-disabled: var(--palette-gray-400);
+  --border-glass-primary: var(--palette-white-a16);
+  --border-neutral-primary: var(--palette-slate-350);
+  --border-neutral-secondary: var(--palette-slate-200);
+  --border-neutral-subtle: var(--palette-slate-50);
+  --border-inverse-primary: var(--palette-white-base);
+  --status-active-primary: var(--palette-teal-400);
+  --status-live-primary: var(--palette-green-500);
+
+  /* Layout */
+  --spacing-button-inset-large: 24px;
+  --spacing-button-inset-small: 14px;
+  --spacing-button-gap: 4px;
+  --radius-button-large: 20px;
+  --radius-button-small: 16px;
+}

@@ -1,0 +1,55 @@
+@layer layout {
+  /* 헤더는 본문과 함께 스크롤된다. 고정하면 짧은 화면에서 본문 글자가 투명한 헤더 아래로 겹쳐 지나가기 때문 */
+  .app-header {
+    --bell-hit-inset: calc((var(--size-row-default) - var(--size-icon-md)) / 2);
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-top: calc(var(--spacing-screen-header-top) + env(safe-area-inset-top));
+    padding-inline: var(--spacing-screen-horizontal);
+  }
+
+  @container app (max-width: 359px) {
+    .app-header {
+      padding-inline: var(--spacing-screen-horizontal-xs);
+    }
+  }
+
+  .app-header__brand {
+    position: relative;
+    margin: 0;
+    padding-left: var(--layout-brand-text-inset);
+    font: var(--text-title-bold);
+    color: var(--foreground-inverse-primary);
+    /* 아주 좁은 폭(글자 200% 확대 등)에서는 줄을 바꿔 종 버튼을 밀어내지 않는다 */
+    min-width: 0;
+  }
+
+  .app-header__logo {
+    position: absolute;
+    left: var(--layout-logo-offset-x);
+    top: var(--layout-logo-offset-y);
+    max-width: none;
+  }
+
+  /* 아이콘은 22 그대로 두고 누르는 영역만 44로 넓힌다 (WCAG 2.5.8) */
+  .app-header__bell {
+    display: flex;
+    flex: none;
+    margin: calc(-1 * var(--bell-hit-inset));
+    padding: var(--bell-hit-inset);
+    border: 0;
+    border-radius: var(--radius-control-full);
+    background: transparent;
+    color: var(--icon-inverse-primary);
+    cursor: pointer;
+  }
+
+  .app-header__bell > svg {
+    width: var(--size-icon-md);
+    height: var(--size-icon-md);
+  }
+}

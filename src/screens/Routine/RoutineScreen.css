@@ -1,0 +1,12 @@
+@layer screens {
+  /* 루틴: 카드 버튼 아래–내비 위 26 (시안) */
+  .screen--routine {
+    --dock-gap: var(--spacing-dock-gap-routine);
+  }
+
+  .routine__dock {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-gap-default);
+  }
+}

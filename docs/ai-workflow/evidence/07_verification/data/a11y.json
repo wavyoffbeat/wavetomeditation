@@ -1,0 +1,260 @@
+{
+ "390x844/": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 4,
+    "nodes": [
+     {
+      "t": "#_r_0_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".card__meta",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".featured-session__description",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".wbutton__label",
+      "m": "Element has insufficient color contrast of 2.09 (foreground color: #ffffff, background color: #19c6d1, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "passes": 39,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "390x844/routine": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 7,
+    "nodes": [
+     {
+      "t": "#_r_0_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "button[aria-label=\"오늘 밤의 흐름에 추가\"] > .wbutton__label",
+      "m": "Element has insufficient color contrast of 2.09 (foreground color: #19c6d1, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "li[data-status=\"live\"] > .timeline__text > .timeline__description",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "li[data-status=\"upcoming\"] > .timeline__text > .timeline__title",
+      "m": "Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background color: #ffffff, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "li[data-status=\"upcoming\"] > .timeline__text > .timeline__description",
+      "m": "Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "time[datetime=\"23:00\"]",
+      "m": "Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "button[data-type=\"Main\"] > .wbutton__label",
+      "m": "Element has insufficient color contrast of 2.09 (foreground color: #ffffff, background color: #19c6d1, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "passes": 40,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "390x844/settings": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 7,
+    "nodes": [
+     {
+      "t": "#_r_0_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "#_r_2_",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "section[aria-labelledby=\"_r_0_\"] > .settings-group__rows > .settings-row[data-size=\"default\"] > .settings-row__button > .settings-row__value",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "#_r_3_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".settings-row[data-size=\"comfortable\"]:nth-child(1) > .settings-row__button > .settings-row__value",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "#_r_8_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "section[aria-labelledby=\"_r_8_\"] > .settings-group__rows > .settings-row[data-size=\"default\"]:nth-child(2) > .settings-row__button > .settings-row__value",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "passes": 39,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "1280x800/": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 4,
+    "nodes": [
+     {
+      "t": "#_r_0_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".card__meta",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".featured-session__description",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".wbutton__label",
+      "m": "Element has insufficient color contrast of 2.09 (foreground color: #ffffff, background color: #19c6d1, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "passes": 39,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "1280x800/routine": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 7,
+    "nodes": [
+     {
+      "t": "#_r_0_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "button[aria-label=\"오늘 밤의 흐름에 추가\"] > .wbutton__label",
+      "m": "Element has insufficient color contrast of 2.09 (foreground color: #19c6d1, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "li[data-status=\"live\"] > .timeline__text > .timeline__description",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "li[data-status=\"upcoming\"] > .timeline__text > .timeline__title",
+      "m": "Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background color: #ffffff, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "li[data-status=\"upcoming\"] > .timeline__text > .timeline__description",
+      "m": "Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "time[datetime=\"23:00\"]",
+      "m": "Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "button[data-type=\"Main\"] > .wbutton__label",
+      "m": "Element has insufficient color contrast of 2.09 (foreground color: #ffffff, background color: #19c6d1, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "passes": 40,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "1280x800/settings": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 7,
+    "nodes": [
+     {
+      "t": "#_r_0_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "#_r_2_",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "section[aria-labelledby=\"_r_0_\"] > .settings-group__rows > .settings-row[data-size=\"default\"] > .settings-row__button > .settings-row__value",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "#_r_3_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": ".settings-row[data-size=\"comfortable\"]:nth-child(1) > .settings-row__button > .settings-row__value",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "#_r_8_",
+      "m": "Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     },
+     {
+      "t": "section[aria-labelledby=\"_r_8_\"] > .settings-group__rows > .settings-row[data-size=\"default\"]:nth-child(2) > .settings-row__button > .settings-row__value",
+      "m": "Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     }
+    ]
+   }
+  ],
+  "passes": 39,
+  "incomplete": [
+   "color-contrast"
+  ]
+ }
+}

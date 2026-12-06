@@ -1,0 +1,150 @@
+/*
+ * 계획에는 있지만 아직 Figma 변수/스타일로 등록하지 않은 토큰.
+ * 이름과 값은 프로젝트 문서 "디자인시스템_토큰계획_v1"을 따른다.
+ * Figma에 등록하면 tokens.css로 옮기고 이 파일에서 지운다.
+ *
+ * 출처: WButton-code/wbutton/src/tokens/pending-tokens.css (원본은 보존)를 앱으로 복사한 뒤
+ *       화면 구현에 필요한 토큰을 같은 규칙으로 더했다 (06단계).
+ * 이 파일은 토큰 정의 파일이므로 원시값(px, 색 참조)을 쓸 수 있다. 화면·컴포넌트 CSS는 여기 이름만 쓴다.
+ */
+:root {
+  /* ---------- Dimension (계획: Dimension 표) ---------- */
+  --size-button-height: 50px;
+  /* Small 높이 32: 시험 적용, 이름은 아직 미정이라 임시 이름 (원본 그대로) */
+  --size-button-height-small: 32px;
+  --size-icon-lg: 24px;
+  --size-icon-md: 22px;
+  --size-icon-sm: 20px;
+  --size-icon-xs: 14px;
+  --size-border-default: 1px;
+  --size-border-emphasis: 2px;
+  --size-icon-container-default: 40px;
+  --size-dot-lg: 10px;
+  --size-dot-md: 7px;
+  --size-dot-sm: 6px;
+  --size-pill-height: 30px;
+  --size-tile-width: 106px;
+  --size-tile-height: 80px;
+  --size-row-default: 44px;
+  --size-row-comfortable: 48px;
+  --size-row-with-description: 60px;
+  --size-switch-width: 60px;
+  --size-switch-height: 28px;
+  --size-switch-knob: 22px;
+  --size-card-width: 342px;
+  --size-screen-width: 390px;
+  --size-hero-illustration-height: 480px;
+  --size-hero-mesh-height: 124px;
+  --size-hero-fade-height: 130px;
+  --size-nav-height: 150px;
+
+  /* ---------- Typography (계획: Typography 표) ----------
+   * 줄높이: 시안 텍스트 상자 높이(26→31, 15→18, 12→14, 11→13)와 같은 값.
+   * 원본은 normal이었지만 브라우저의 normal(Noto Sans KR 약 1.45)은 시안보다 커서 바꿨다. 버튼은 높이가 고정이라 차이 없음.
+   * 06에서는 1.2배로 두었으나 12px이 14.4가 되어 설정 화면에서 1.4px씩 밀려, 07 검증 후 시안 값으로 맞췄다. */
+  --text-display-regular: 400 26px/31px 'Noto Sans KR', sans-serif;
+  --text-display-bold: 700 26px/31px 'Noto Sans KR', sans-serif;
+  --text-title-bold: 700 15px/18px 'Noto Sans KR', sans-serif;
+  --text-body-medium: 500 12px/14px 'Noto Sans KR', sans-serif;
+  --text-caption-regular: 400 11px/13px 'Noto Sans KR', sans-serif;
+
+  /* ---------- Spacing — 화면용 (계획: Spacing 화면용 표) ---------- */
+  --spacing-stack-xxs: 4px;
+  --spacing-switch-inset-left: 5px;
+  --spacing-pill-inset-vertical: 7px;
+  --spacing-inline-sm: 8px;
+  --spacing-group-inset-bottom: 8px;
+  --spacing-inline-md: 10px;
+  --spacing-stack-sm: 10px;
+  --spacing-switch-inset-right: 10px;
+  --spacing-pill-inset-left: 12px;
+  --spacing-tile-inset-top: 12px;
+  --spacing-gap-default: 12px;
+  --spacing-pill-inset-right: 14px;
+  --spacing-tile-inset-left: 14px;
+  --spacing-card-inset-top: 14px;
+  --spacing-inline-lg: 14px;
+  --spacing-group-inset-top: 16px;
+  --spacing-group-inset-horizontal: 20px;
+  --spacing-card-inset-right: 20px;
+  --spacing-card-inset-left: 21px;
+  --spacing-stack-greeting: 23px;
+  --spacing-screen-horizontal: 24px;
+  --spacing-section-gap: 24px;
+  --spacing-screen-header-top: 54px;
+  --spacing-screen-content-top: 100px;
+
+  /* ---------- Radius — 화면용 (계획: Radius 화면용 표) ---------- */
+  --radius-container-md: 16px;
+  --radius-container-lg: 20px;
+  --radius-control-full: 9999px;
+
+  /* ---------- Elevation (계획: Elevation 표) ---------- */
+  --elevation-brand-button: 0 6px 20px 0 color-mix(in srgb, var(--palette-teal-500) 40%, transparent);
+  --elevation-neutral-knob: 0 1px 3px 0 color-mix(in srgb, var(--palette-black-base) 22%, transparent);
+  --elevation-glow-active: 0 0 6px 0 color-mix(in srgb, var(--palette-teal-400) 90%, transparent);
+  /* Figma 배경 흐림 10 = CSS blur(5px) (Figma 코드 내보내기 기준) */
+  --elevation-glass-blur: blur(5px);
+
+  /* ---------- 그라데이션 (계획: Paint Style, 미등록) ---------- */
+  --background-brand-primary: linear-gradient(
+    to bottom,
+    var(--palette-navy-600) 0%,
+    var(--palette-navy-750) 55%,
+    var(--palette-navy-900) 100%
+  );
+  --background-brand-fade: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--palette-navy-750) 0%, transparent),
+    var(--palette-navy-750)
+  );
+  --surface-brand-gradient: linear-gradient(to bottom, var(--palette-teal-400), var(--palette-purple-500));
+
+  /* ---------- 계획에 없는 시안 값 (06단계에서 추가, 이름 확정 필요) ----------
+   * 시안 좌표에서 읽은 값. 토큰 계획 v1에 이름이 없어 임시 이름을 붙였다. */
+  --spacing-inline-xs: 6px; /* 진행 중 제목–Live dot */
+  --spacing-inline-label: 7px; /* 라벨 점–글자, 로고–서비스 이름 */
+  --spacing-stack-greeting-line: 5px; /* 인사말 두 줄 사이 */
+  --spacing-dock-gap-home: 54px; /* 홈: 카드 버튼 아래–내비 위 */
+  --spacing-dock-gap-routine: 26px; /* 루틴: 카드 버튼 아래–내비 위 */
+  --spacing-screen-horizontal-xs: 16px; /* 앱 열 360 미만 좌우 여백 (03 결정 3-1) */
+  --spacing-scroll-end: 16px; /* 스크롤 끝 여백 (03 결정 3-2) */
+  --size-app-max-width: 430px; /* 앱 열 최대 폭 (03 결정 3-1) */
+  /* 배경 일러스트·내비는 앱 열 폭에 맞춰 비율로 커지고 작아진다.
+   * 아래 숫자는 시안 390 폭 기준 좌표(단위 없음). CSS에서 (앱 열 폭 / 390)을 곱해 쓴다. */
+  --layout-design-width: 390;
+  --layout-hero-height: 480;
+  --layout-hero-mesh-top-home: 344; /* Breath Mesh 위치 */
+  --layout-hero-mesh-top-routine: 262;
+  --layout-hero-mesh-height: 124;
+  --layout-hero-fade-top: 350;
+  --layout-hero-fade-height: 130;
+  --layout-nav-height: 150;
+  --layout-nav-icon-top: 78; /* 내비 안 아이콘 위쪽 */
+  --layout-nav-icon-top-raised: 50; /* 가운데(홈) 아이콘 */
+  --layout-nav-x-routine: 52; /* 아이콘 가운데 x */
+  --layout-nav-x-home: 195;
+  --layout-nav-x-settings: 338;
+  --layout-nav-item-width: 60px; /* 내비 라벨 상자 폭 */
+  --layout-nav-dot-gap: 7px; /* 활성 점–아이콘 */
+  --layout-nav-label-gap: 4px; /* 아이콘–라벨 */
+  --layout-brand-text-inset: 28px; /* 화면 여백 끝–서비스 이름 (52 − 24) */
+  --layout-logo-offset-x: -3px; /* 로고 SVG 그림자 여백 보정 (그래픽 x 25) */
+  --layout-logo-offset-y: -5px; /* 그래픽 y 49 (글자 위쪽 54 기준) */
+  --layout-figure-offset-x: 5px; /* 카드 원 안 인물 SVG 위치 */
+  --layout-figure-offset-y: 6px;
+
+  /* ---------- 화면 전환 (03 결정 4장 초안 값) ---------- */
+  --motion-duration-screen: 240ms;
+  --motion-duration-reduced: 120ms;
+  --motion-easing-screen: ease-out;
+  --motion-distance-screen: 8px;
+  --layout-label-dot-top: 5px; /* 라벨 줄 안 점 위치 */
+  --layout-live-dot-top: 4px;
+  --layout-timeline-line-height: 14px; /* 타임라인 선 길이 */
+  --layout-timeline-step-gap: 14px; /* 단계 사이 (선 길이와 같음) */
+  --layout-card-featured-gap: 18px; /* 홈 카드: 라벨 줄–내용, 내용–카드 아래 */
+  --layout-card-timeline-bottom: 10px; /* 루틴 카드: 마지막 단계–카드 아래 */
+  --layout-title-sub-gap: 6px; /* 홈 카드 제목–보조문구 */
+  --layout-timeline-time-top: 10px; /* 루틴 단계: 아이콘 원 위쪽–시각 (07 검증에서 추가) */
+}

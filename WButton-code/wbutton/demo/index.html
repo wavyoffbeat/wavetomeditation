@@ -1,0 +1,226 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>WButton demo</title><style>/* 자동 생성 파일: scripts/build-tokens.mjs. 직접 수정하지 말고 Figma 변수를 바꾼 뒤 다시 생성할 것 */
+/* Figma file RhLtguEHZKRGEbKpZ8hR8V, local variables, exported 2026-12-06 */
+
+:root {
+  /* Atomic: 컴포넌트에서 직접 쓰지 않는다 (Figma에서도 숨김) */
+  --palette-navy-600: #0F4457;
+  --palette-navy-700: #12324A;
+  --palette-navy-750: #0C2C44;
+  --palette-navy-800: #102C40;
+  --palette-navy-900: #0A1E33;
+  --palette-teal-400: #2FD3D8;
+  --palette-teal-500: #19C6D1;
+  --palette-purple-500: #7C6CF0;
+  --palette-green-500: #3DDC84;
+  --palette-yellow-500: #FFF600;
+  --palette-slate-50: #EAF0F3;
+  --palette-slate-100: #E8EEF3;
+  --palette-slate-200: #D5DEE6;
+  --palette-slate-250: #CCD8DF;
+  --palette-slate-300: #C0D8E0;
+  --palette-slate-350: #C2CDDD;
+  --palette-slate-500: #7FA3B8;
+  --palette-slate-550: #8A99A8;
+  --palette-slate-600: #7C929F;
+  --palette-slate-700: #6B7C8C;
+  --palette-gray-400: #B9B9B9;
+  --palette-white-base: #FFFFFF;
+  --palette-white-a65: #FFFFFFA6;
+  --palette-white-a16: #FFFFFF29;
+  --palette-white-a10: #FFFFFF1A;
+  --palette-black-base: #000000;
+
+  /* Semantic: Atomic을 참조한다 */
+  --surface-neutral-primary: var(--palette-white-base);
+  --surface-neutral-secondary: var(--palette-slate-100);
+  --surface-neutral-disabled: var(--palette-slate-250);
+  --surface-brand-primary: var(--palette-teal-500);
+  --surface-glass-primary: var(--palette-white-a10);
+  --surface-inverse-primary: var(--palette-navy-800);
+  --foreground-neutral-primary: var(--palette-navy-700);
+  --foreground-neutral-secondary: var(--palette-slate-700);
+  --foreground-neutral-disabled: var(--palette-slate-550);
+  --foreground-inverse-primary: var(--palette-white-base);
+  --foreground-inverse-secondary: var(--palette-white-a65);
+  --foreground-inverse-tertiary: var(--palette-slate-300);
+  --foreground-accent-primary: var(--palette-purple-500);
+  --foreground-brand-primary: var(--palette-teal-500);
+  --icon-inverse-primary: var(--palette-white-base);
+  --icon-inverse-inactive: var(--palette-slate-500);
+  --icon-brand-primary: var(--palette-teal-400);
+  --icon-brand-secondary: var(--palette-teal-500);
+  --icon-neutral-secondary: var(--palette-slate-600);
+  --icon-neutral-disabled: var(--palette-gray-400);
+  --border-glass-primary: var(--palette-white-a16);
+  --border-neutral-primary: var(--palette-slate-350);
+  --border-neutral-secondary: var(--palette-slate-200);
+  --border-neutral-subtle: var(--palette-slate-50);
+  --border-inverse-primary: var(--palette-white-base);
+  --status-active-primary: var(--palette-teal-400);
+  --status-live-primary: var(--palette-green-500);
+
+  /* Layout */
+  --spacing-button-inset-large: 24px;
+  --spacing-button-inset-small: 14px;
+  --spacing-button-gap: 4px;
+  --radius-button-large: 20px;
+  --radius-button-small: 16px;
+}
+
+/*
+ * 계획에는 있지만 아직 Figma 변수/스타일로 등록하지 않은 토큰.
+ * 이름과 값은 프로젝트 문서 "디자인시스템_토큰계획_v1"을 따른다.
+ * Figma에 등록하면 tokens.css로 옮기고 이 파일에서 지운다.
+ */
+:root {
+  /* Dimension (계획: Size/Button/Height = 50) */
+  --size-button-height: 50px;
+  /* Dimension (Small 높이 32: 시험 적용, 이름은 아직 미정이라 임시 이름) */
+  --size-button-height-small: 32px;
+  /* Dimension (계획: Size/Icon/SM, Size/Icon/XS, Size/Border/Default) */
+  --size-icon-sm: 20px;
+  --size-icon-xs: 14px;
+  --size-border-default: 1px;
+
+  /* Typography (계획: Text/Title/Bold, Text/Body/Medium. 줄높이 미지정 = normal) */
+  --text-title-bold: 700 15px/normal 'Noto Sans KR', sans-serif;
+  --text-body-medium: 500 12px/normal 'Noto Sans KR', sans-serif;
+
+  /* Elevation (계획: Elevation/Brand/Button = y6 blur20, Teal/500 40%) */
+  --elevation-brand-button: 0 6px 20px 0 color-mix(in srgb, var(--palette-teal-500) 40%, transparent);
+}
+
+/*
+ * WButton
+ * 모든 값은 토큰(var(--…))만 참조한다. 헥사코드와 숫자 여백을 직접 쓰지 않는다.
+ * 0과 100%는 토큰이 아닌 레이아웃 키워드로 본다.
+ */
+
+.wbutton {
+  /* 구조: 모든 종류가 같은 1px 안쪽 테두리 자리를 갖는다 (Figma: stroke inside) */
+  box-sizing: border-box;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-button-gap);
+  margin: 0;
+  border-style: solid;
+  border-width: var(--size-border-default);
+  cursor: pointer;
+  white-space: nowrap;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+
+  /* 크기·배치·종류 규칙이 아래 변수를 채운다 */
+  height: var(--_height);
+  padding-block: 0;
+  padding-inline: var(--_inset);
+  border-radius: var(--_radius);
+  font: var(--_font);
+  background-color: var(--_bg);
+  border-color: var(--_border);
+  color: var(--_fg);
+  box-shadow: var(--_shadow, none);
+}
+
+.wbutton:disabled {
+  cursor: not-allowed;
+}
+
+.wbutton__label {
+  color: var(--_fg);
+}
+
+.wbutton__icon {
+  display: inline-flex;
+  flex: none;
+  width: var(--_icon-size);
+  height: var(--_icon-size);
+  color: var(--_icon);
+}
+
+.wbutton__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- Size ---------- */
+.wbutton[data-size='Large'] {
+  --_height: var(--size-button-height);
+  --_inset: var(--spacing-button-inset-large);
+  --_radius: var(--radius-button-large);
+  --_font: var(--text-title-bold);
+  --_icon-size: var(--size-icon-sm);
+}
+
+.wbutton[data-size='Small'] {
+  --_height: var(--size-button-height-small);
+  --_inset: var(--spacing-button-inset-small);
+  --_radius: var(--radius-button-small);
+  --_font: var(--text-body-medium);
+  --_icon-size: var(--size-icon-xs);
+}
+
+/* ---------- Placement ---------- */
+.wbutton[data-placement='CardBottom'] {
+  width: 100%;
+  border-radius: 0 0 var(--_radius) var(--_radius);
+}
+
+/* ---------- Type × State ---------- */
+.wbutton[data-type='Main'] {
+  --_bg: var(--surface-brand-primary);
+  --_border: var(--surface-brand-primary);
+  --_fg: var(--foreground-inverse-primary);
+  --_icon: var(--icon-inverse-primary);
+  --_shadow: var(--elevation-brand-button);
+}
+
+.wbutton[data-type='Alternative'] {
+  --_bg: var(--surface-neutral-secondary);
+  --_border: var(--surface-neutral-secondary);
+  --_fg: var(--foreground-neutral-primary);
+  --_icon: var(--icon-neutral-secondary);
+}
+
+.wbutton[data-type='Outlined'] {
+  --_bg: transparent;
+  --_border: var(--border-neutral-primary);
+  --_fg: var(--foreground-brand-primary);
+  --_icon: var(--icon-brand-secondary);
+}
+
+.wbutton[data-type='Ghost'] {
+  --_bg: transparent;
+  --_border: transparent;
+  --_fg: var(--foreground-brand-primary);
+  --_icon: var(--icon-brand-secondary);
+}
+
+.wbutton[data-type='Main'][data-state='Disabled'],
+.wbutton[data-type='Alternative'][data-state='Disabled'] {
+  --_bg: var(--surface-neutral-disabled);
+  --_border: var(--surface-neutral-disabled);
+  --_fg: var(--foreground-neutral-disabled);
+  --_icon: var(--icon-neutral-disabled);
+  --_shadow: none;
+}
+
+.wbutton[data-type='Outlined'][data-state='Disabled'] {
+  --_border: var(--border-neutral-secondary);
+  --_fg: var(--foreground-neutral-disabled);
+  --_icon: var(--icon-neutral-disabled);
+}
+
+.wbutton[data-type='Ghost'][data-state='Disabled'] {
+  --_fg: var(--foreground-neutral-disabled);
+  --_icon: var(--icon-neutral-disabled);
+}
+
+
+body{margin:0;padding:24px;background:var(--surface-neutral-primary);font:var(--text-body-medium);color:var(--foreground-neutral-secondary)}
+h2{font:var(--text-title-bold);color:var(--foreground-neutral-primary)}
+.row{display:grid;grid-template-columns:160px 200px 342px 140px;align-items:center;gap:24px;margin-bottom:20px}
+.cell.wide{width:342px}
+</style></head><body><main><h2>WButton · 24 variants</h2><div class="grid"><div class="row"><span class="cap">Main · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Main · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Alternative · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Alternative · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Outlined · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Outlined · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Ghost · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__label">명상 시작하기</span></button></div></div><div class="row"><span class="cap">Ghost · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__label">명상 시작하기</span></button></div></div></div><h2>Leading / Trailing icon 켬</h2><div class="grid"><div class="row"><span class="cap">Main · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Main · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Main" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Main" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Alternative · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Alternative · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Alternative" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Alternative" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Outlined · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Outlined · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Outlined" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Outlined" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Ghost · Default</span><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="CardBottom" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Small" data-placement="Standalone" data-state="Default"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="row"><span class="cap">Ghost · Disabled</span><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell wide"><button type="button" class="wbutton" data-type="Ghost" data-size="Large" data-placement="CardBottom" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="cell"><button type="button" class="wbutton" data-type="Ghost" data-size="Small" data-placement="Standalone" data-state="Disabled" disabled="" aria-disabled="true"><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12.25 7C12.25 9.89949 9.89949 12.25 7 12.25C4.1005 12.25 1.75 9.89949 1.75 7C1.75 4.1005 4.1005 1.75 7 1.75C9.89949 1.75 12.25 4.1005 12.25 7Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4.66663 7H9.33329M6.99996 4.66666V9.33333" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="wbutton__label">추가</span><span class="wbutton__icon"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.91663 7H10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 3.20834L10.7917 7L7 10.7917" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div></div></main></body></html>

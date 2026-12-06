@@ -1,0 +1,93 @@
+@layer layout {
+  .bottom-nav {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 3;
+    container-type: inline-size;
+    /* 홈 표시줄이 있는 기기는 그만큼 아래로 늘린다 (03 결정 3-2) */
+    padding-bottom: env(safe-area-inset-bottom);
+    background: linear-gradient(to top, var(--surface-inverse-primary) 50%, transparent 50%);
+  }
+
+  .bottom-nav__curve {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .bottom-nav__list {
+    --u: calc(100cqw / var(--layout-design-width));
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bottom-nav__item {
+    --x: var(--layout-nav-x-home);
+    --icon-top: var(--layout-nav-icon-top-raised);
+    position: absolute;
+    left: calc(var(--x) * var(--u));
+    top: calc(var(--icon-top) * var(--u));
+    width: var(--layout-nav-item-width);
+    transform: translateX(-50%);
+  }
+
+  .bottom-nav__item[data-tab='routine'] {
+    --x: var(--layout-nav-x-routine);
+    --icon-top: var(--layout-nav-icon-top);
+  }
+
+  .bottom-nav__item[data-tab='settings'] {
+    --x: var(--layout-nav-x-settings);
+    --icon-top: var(--layout-nav-icon-top);
+  }
+
+  /* 누르는 영역: 폭 60 × 높이 44 이상 (아이콘 24 + 간격 + 라벨) */
+  .bottom-nav__link {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--layout-nav-label-gap);
+    min-height: var(--size-row-default);
+    color: var(--icon-inverse-inactive);
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .bottom-nav__link[data-active='true'] {
+    color: var(--icon-brand-primary);
+  }
+
+  .bottom-nav__icon {
+    display: flex;
+    width: var(--size-icon-lg);
+    height: var(--size-icon-lg);
+  }
+
+  .bottom-nav__icon > svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .bottom-nav__label {
+    font: var(--text-caption-regular);
+    color: var(--foreground-inverse-primary);
+    text-align: center;
+  }
+
+  .bottom-nav__dot {
+    position: absolute;
+    top: calc(-1 * (var(--size-dot-sm) + var(--layout-nav-dot-gap)));
+    left: 50%;
+    width: var(--size-dot-sm);
+    height: var(--size-dot-sm);
+    border-radius: var(--radius-control-full);
+    background: var(--status-active-primary);
+    box-shadow: var(--elevation-glow-active);
+    transform: translateX(-50%);
+    view-transition-name: nav-active-dot;
+  }
+}

@@ -1,0 +1,6 @@
+@layer screens {
+  /* 홈: 카드 버튼 아래–내비 위 54 (시안) */
+  .screen--home {
+    --dock-gap: var(--spacing-dock-gap-home);
+  }
+}

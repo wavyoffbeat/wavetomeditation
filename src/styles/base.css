@@ -1,0 +1,40 @@
+/*
+ * 기본 스타일. 색·간격 값은 토큰 단계(구현 계획 04, 3단계)에서 토큰으로 연결합니다.
+ * 이 파일에는 색을 넣지 않습니다.
+ */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-family: 'Noto Sans KR', system-ui, sans-serif;
+    letter-spacing: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+
+  button {
+    font: inherit;
+  }
+
+  img,
+  svg {
+    display: block;
+  }
+}

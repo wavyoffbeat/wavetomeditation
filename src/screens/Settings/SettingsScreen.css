@@ -1,0 +1,33 @@
+@layer screens {
+  /* 설정: 그룹 사이 12, 소개–그룹 24. 높이와 상관없이 본문이 스크롤된다 (03 결정 3-2) */
+  .screen--settings {
+    gap: var(--spacing-section-gap);
+  }
+
+  .settings-intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-stack-sm);
+  }
+
+  .settings-intro__title {
+    margin: 0;
+    font: var(--text-display-bold);
+    color: var(--foreground-inverse-primary);
+  }
+
+  .settings-intro__title:focus {
+    outline: none;
+  }
+
+  .settings-intro__description {
+    font: var(--text-body-medium);
+    color: var(--foreground-inverse-tertiary);
+  }
+
+  .settings-groups {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-gap-default);
+  }
+}

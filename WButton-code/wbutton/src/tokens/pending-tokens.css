@@ -1,0 +1,22 @@
+/*
+ * 계획에는 있지만 아직 Figma 변수/스타일로 등록하지 않은 토큰.
+ * 이름과 값은 프로젝트 문서 "디자인시스템_토큰계획_v1"을 따른다.
+ * Figma에 등록하면 tokens.css로 옮기고 이 파일에서 지운다.
+ */
+:root {
+  /* Dimension (계획: Size/Button/Height = 50) */
+  --size-button-height: 50px;
+  /* Dimension (Small 높이 32: 시험 적용, 이름은 아직 미정이라 임시 이름) */
+  --size-button-height-small: 32px;
+  /* Dimension (계획: Size/Icon/SM, Size/Icon/XS, Size/Border/Default) */
+  --size-icon-sm: 20px;
+  --size-icon-xs: 14px;
+  --size-border-default: 1px;
+
+  /* Typography (계획: Text/Title/Bold, Text/Body/Medium. 줄높이 미지정 = normal) */
+  --text-title-bold: 700 15px/normal 'Noto Sans KR', sans-serif;
+  --text-body-medium: 500 12px/normal 'Noto Sans KR', sans-serif;
+
+  /* Elevation (계획: Elevation/Brand/Button = y6 blur20, Teal/500 40%) */
+  --elevation-brand-button: 0 6px 20px 0 color-mix(in srgb, var(--palette-teal-500) 40%, transparent);
+}

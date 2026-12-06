@@ -1,0 +1,2098 @@
+[
+ {
+  "category": "모바일",
+  "device": "Galaxy S 360x740",
+  "size": "360x740",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 360
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 360
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 360
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "모바일",
+  "device": "iPhone SE 375x667",
+  "size": "375x667",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 375
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 375
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 375
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "모바일",
+  "device": "iPhone 14 390x844",
+  "size": "390x844",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 390
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 390
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 390
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "모바일",
+  "device": "iPhone Pro Max 430x932",
+  "size": "430x932",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "모바일",
+  "device": "작은 폭 320x568",
+  "size": "320x568",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 320
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [
+     "진행 중 · 심박에 맞춰 파도 소리",
+     "예정 · 빗소리와 함께 잠들어요"
+    ],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 320
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 320
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "태블릿",
+  "device": "iPad 768x1024",
+  "size": "768x1024",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "태블릿",
+  "device": "iPad 가로 1024x768",
+  "size": "1024x768",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "태블릿",
+  "device": "iPad Pro 1024x1366",
+  "size": "1024x1366",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "PC",
+  "device": "Laptop 1280x800",
+  "size": "1280x800",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "keyboardFocus": [
+    {
+     "n": "알림",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "알림 시간오후 10",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "배경 사운드잔잔한 ",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "도움말 및 문의",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "앱 정보버전 1.0",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "루틴",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "홈",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "설정",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    }
+   ],
+   "enterOnLink": null,
+   "keyboardActivate": {
+    "switchEnter": "false",
+    "switchSpace": "true",
+    "linkEnterUrl": "/routine",
+    "focusAfterNav": "H1"
+   },
+   "cursor": [
+    "pointer"
+   ],
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "PC",
+  "device": "Desktop 1440x900",
+  "size": "1440x900",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "keyboardFocus": [
+    {
+     "n": "알림",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "알림 시간오후 10",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "배경 사운드잔잔한 ",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "도움말 및 문의",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "앱 정보버전 1.0",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "루틴",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "홈",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "설정",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    }
+   ],
+   "enterOnLink": null,
+   "keyboardActivate": {
+    "switchEnter": "false",
+    "switchSpace": "true",
+    "linkEnterUrl": "/routine",
+    "focusAfterNav": "H1"
+   },
+   "cursor": [
+    "pointer"
+   ],
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ },
+ {
+  "category": "PC",
+  "device": "Full HD 1920x1080",
+  "size": "1920x1080",
+  "screens": {
+   "home": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "routine": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "오늘 밤의 흐름에 추가",
+      "w": 70,
+      "h": 32
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   },
+   "settings": {
+    "hScroll": false,
+    "clipped": [],
+    "ellipsized": [],
+    "outside": [],
+    "small": [],
+    "under44": [
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     },
+     {
+      "n": "",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "coveredByNav": false,
+    "headOverlap": false,
+    "navInView": true,
+    "column": 430
+   }
+  },
+  "links": {
+   "hrefs": [
+    "/routine",
+    "/",
+    "/settings"
+   ],
+   "sequence": [
+    {
+     "to": "/routine",
+     "url": "/routine",
+     "h1ok": true,
+     "current": "/routine",
+     "title": "루틴 · Wave To Meditate"
+    },
+    {
+     "to": "/settings",
+     "url": "/settings",
+     "h1ok": true,
+     "current": "/settings",
+     "title": "설정 · Wave To Meditate"
+    },
+    {
+     "to": "/",
+     "url": "/",
+     "h1ok": true,
+     "current": "/",
+     "title": "홈 · Wave To Meditate"
+    }
+   ],
+   "back": "/settings",
+   "forward": "/",
+   "reloadRoutine": true,
+   "unknownTo": "/"
+  },
+  "inputs": {
+   "switchBefore": [
+    "true",
+    "true",
+    "false"
+   ],
+   "switchAfterTap": [
+    "false",
+    "false",
+    "true"
+   ],
+   "switchColors": [
+    "rgb(204, 216, 223)",
+    "rgb(204, 216, 223)",
+    "rgb(25, 198, 209)"
+   ],
+   "knobLeft": [
+    6,
+    6,
+    32
+   ],
+   "keptAfterNav": [
+    "false",
+    "false",
+    "true"
+   ],
+   "announce": {
+    "settingsRow": "알림 시간 설정 기능은 준비 중이에요.",
+    "bell": "알림 기능은 준비 중이에요.",
+    "ghostAdd": "루틴 추가 기능은 준비 중이에요.",
+    "ctaRoutine": "명상 재생 기능은 준비 중이에요."
+   }
+  },
+  "states": {
+   "keyboardFocus": [
+    {
+     "n": "알림",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "알림 시간오후 10",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "배경 사운드잔잔한 ",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "",
+     "role": "switch",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "도움말 및 문의",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "앱 정보버전 1.0",
+     "role": "BUTTON",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "루틴",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "홈",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    },
+    {
+     "n": "설정",
+     "role": "A",
+     "visible": true,
+     "outline": "auto 1px rgb(16, 16, 16)"
+    }
+   ],
+   "enterOnLink": null,
+   "keyboardActivate": {
+    "switchEnter": "false",
+    "switchSpace": "true",
+    "linkEnterUrl": "/routine",
+    "focusAfterNav": "H1"
+   },
+   "cursor": [
+    "pointer"
+   ],
+   "home": {
+    "current": [
+     "/"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "홈"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "routine": {
+    "current": [
+     "/routine"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "루틴"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": true
+   },
+   "settings": {
+    "current": [
+     "/settings"
+    ],
+    "dots": 1,
+    "visibleLabels": [
+     "설정"
+    ],
+    "activeColor": "rgb(47, 211, 216)",
+    "mesh": false
+   }
+  },
+  "errors": [],
+  "issues": []
+ }
+]

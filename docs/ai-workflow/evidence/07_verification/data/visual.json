@@ -1,0 +1,2803 @@
+{
+ "screens": {
+  "home": {
+   "pos": [
+    {
+     "name": "헤더 서비스 이름",
+     "kind": "text",
+     "exp": [
+      52,
+      54,
+      null,
+      18
+     ],
+     "got": [
+      52,
+      54,
+      130,
+      18
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "헤더 로고 그래픽(SVG 상자)",
+     "kind": "box",
+     "exp": [
+      21,
+      49,
+      28,
+      33
+     ],
+     "got": [
+      21,
+      49,
+      28,
+      33
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "헤더 종 아이콘",
+     "kind": "box",
+     "exp": [
+      344,
+      54,
+      22,
+      22
+     ],
+     "got": [
+      344,
+      54,
+      22,
+      22
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "인사말 1줄",
+     "kind": "text",
+     "exp": [
+      24,
+      100,
+      null,
+      31
+     ],
+     "got": [
+      24,
+      100,
+      182,
+      31
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "인사말 2줄",
+     "kind": "text",
+     "exp": [
+      24,
+      136,
+      null,
+      31
+     ],
+     "got": [
+      24,
+      136,
+      207.1,
+      31
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "상태 필",
+     "kind": "box",
+     "exp": [
+      24,
+      190,
+      172,
+      30
+     ],
+     "got": [
+      24,
+      190,
+      173.1,
+      30
+     ],
+     "status": "WARNING",
+     "worst": 0
+    },
+    {
+     "name": "상태 필 점",
+     "kind": "box",
+     "exp": [
+      37,
+      201.5,
+      7,
+      7
+     ],
+     "got": [
+      37,
+      201.5,
+      7,
+      7
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드",
+     "kind": "box",
+     "exp": [
+      24,
+      486,
+      342,
+      104
+     ],
+     "got": [
+      24,
+      486,
+      342,
+      104
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드 라벨 점",
+     "kind": "box",
+     "exp": [
+      45,
+      505,
+      6,
+      6
+     ],
+     "got": [
+      45,
+      504,
+      6,
+      6
+     ],
+     "status": "PASS",
+     "worst": 1
+    },
+    {
+     "name": "카드 라벨",
+     "kind": "text",
+     "exp": [
+      58,
+      500,
+      null,
+      14
+     ],
+     "got": [
+      58,
+      500,
+      58.6,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드 보조문구(오른쪽 끝)",
+     "kind": "right",
+     "exp": [
+      346,
+      500,
+      null,
+      14
+     ],
+     "got": [
+      346,
+      500,
+      73,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드 아이콘 원",
+     "kind": "box",
+     "exp": [
+      45,
+      532,
+      40,
+      40
+     ],
+     "got": [
+      45,
+      532,
+      40,
+      40
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드 인물(SVG 상자)",
+     "kind": "box",
+     "exp": [
+      50,
+      538,
+      30,
+      35
+     ],
+     "got": [
+      50,
+      538,
+      30,
+      35
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드 제목",
+     "kind": "text",
+     "exp": [
+      99,
+      532,
+      null,
+      18
+     ],
+     "got": [
+      99,
+      532,
+      168.6,
+      18
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드 보조문구",
+     "kind": "text",
+     "exp": [
+      99,
+      556,
+      null,
+      14
+     ],
+     "got": [
+      99,
+      556,
+      153.6,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "CTA 버튼",
+     "kind": "box",
+     "exp": [
+      24,
+      590,
+      342,
+      50
+     ],
+     "got": [
+      24,
+      590,
+      342,
+      50
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "배경 숲",
+     "kind": "box",
+     "exp": [
+      0,
+      0,
+      390,
+      480
+     ],
+     "got": [
+      0,
+      0,
+      390,
+      480
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "Breath Mesh",
+     "kind": "box",
+     "exp": [
+      0,
+      344,
+      390,
+      124
+     ],
+     "got": [
+      0,
+      344,
+      390,
+      124
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "Fade",
+     "kind": "box",
+     "exp": [
+      0,
+      350,
+      390,
+      130
+     ],
+     "got": [
+      0,
+      350,
+      390,
+      130
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "하단 내비",
+     "kind": "box",
+     "exp": [
+      0,
+      694,
+      390,
+      150
+     ],
+     "got": [
+      0,
+      694,
+      390,
+      150
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 루틴 아이콘",
+     "kind": "box",
+     "exp": [
+      40,
+      772,
+      24,
+      24
+     ],
+     "got": [
+      40,
+      772,
+      24,
+      24
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 홈 아이콘",
+     "kind": "box",
+     "exp": [
+      183,
+      744,
+      24,
+      24
+     ],
+     "got": [
+      183,
+      744,
+      24,
+      24
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 설정 아이콘",
+     "kind": "box",
+     "exp": [
+      326,
+      772,
+      24,
+      24
+     ],
+     "got": [
+      326,
+      772,
+      24,
+      24
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 활성 점",
+     "kind": "box",
+     "exp": [
+      192,
+      731,
+      6,
+      6
+     ],
+     "got": [
+      192,
+      731,
+      6,
+      6
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 라벨(가운데 x)",
+     "kind": "center",
+     "exp": [
+      195,
+      772,
+      null,
+      13
+     ],
+     "got": [
+      195,
+      772,
+      10.1,
+      13
+     ],
+     "status": "PASS",
+     "worst": 0
+    }
+   ],
+   "font": [
+    {
+     "name": "서비스 이름 inside/i1",
+     "exp": [
+      15,
+      700
+     ],
+     "got": [
+      15,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "18px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "인사말 1줄 head/h1",
+     "exp": [
+      26,
+      400
+     ],
+     "got": [
+      26,
+      400
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "31px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "인사말 2줄 head/h2",
+     "exp": [
+      26,
+      700
+     ],
+     "got": [
+      26,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "31px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "상태 필 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 라벨 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 보조 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 제목 inside/i1",
+     "exp": [
+      15,
+      700
+     ],
+     "got": [
+      15,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "18px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 설명 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "CTA button/b3",
+     "exp": [
+      15,
+      700
+     ],
+     "got": [
+      15,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "18px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "내비 라벨 inside/i3",
+     "exp": [
+      11,
+      400
+     ],
+     "got": [
+      11,
+      400
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "13px",
+     "ls": "normal",
+     "status": "PASS"
+    }
+   ],
+   "color": [
+    {
+     "name": "서비스 이름 Foreground/Inverse/Primary",
+     "prop": "color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    },
+    {
+     "name": "종 아이콘 Icon/Inverse/Primary",
+     "prop": "color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    },
+    {
+     "name": "필 배경 Surface/Glass/Primary",
+     "prop": "background-color",
+     "exp": [
+      255,
+      255,
+      255,
+      0.1
+     ],
+     "got": "rgba(255, 255, 255, 0.1)",
+     "status": "PASS"
+    },
+    {
+     "name": "필 테두리 Border/Glass/Primary",
+     "prop": "border-top-color",
+     "exp": [
+      255,
+      255,
+      255,
+      0.16
+     ],
+     "got": "rgba(255, 255, 255, 0.16)",
+     "status": "PASS"
+    },
+    {
+     "name": "필 점 Status/Active/Primary",
+     "prop": "background-color",
+     "exp": [
+      47,
+      211,
+      216,
+      1
+     ],
+     "got": "rgb(47, 211, 216)",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 배경 Surface/Neutral/Primary",
+     "prop": "background-color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 라벨 Foreground/Accent/Primary",
+     "prop": "color",
+     "exp": [
+      124,
+      108,
+      240,
+      1
+     ],
+     "got": "rgb(124, 108, 240)",
+     "status": "PASS"
+    },
+    {
+     "name": "라벨 점",
+     "prop": "background-color",
+     "exp": [
+      124,
+      108,
+      240,
+      1
+     ],
+     "got": "rgb(124, 108, 240)",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 보조 Foreground/Neutral/Secondary",
+     "prop": "color",
+     "exp": [
+      107,
+      124,
+      140,
+      1
+     ],
+     "got": "rgb(107, 124, 140)",
+     "status": "PASS"
+    },
+    {
+     "name": "카드 제목 Foreground/Neutral/Primary",
+     "prop": "color",
+     "exp": [
+      18,
+      50,
+      74,
+      1
+     ],
+     "got": "rgb(18, 50, 74)",
+     "status": "PASS"
+    },
+    {
+     "name": "CTA 배경 Surface/Brand/Primary",
+     "prop": "background-color",
+     "exp": [
+      25,
+      198,
+      209,
+      1
+     ],
+     "got": "rgb(25, 198, 209)",
+     "status": "PASS"
+    },
+    {
+     "name": "CTA 글자 Foreground/Inverse/Primary",
+     "prop": "color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    },
+    {
+     "name": "내비 활성 아이콘 Icon/Brand/Primary",
+     "prop": "color",
+     "exp": [
+      47,
+      211,
+      216,
+      1
+     ],
+     "got": "rgb(47, 211, 216)",
+     "status": "PASS"
+    },
+    {
+     "name": "내비 비활성 아이콘 Icon/Inverse/Inactive",
+     "prop": "color",
+     "exp": [
+      127,
+      163,
+      184,
+      1
+     ],
+     "got": "rgb(127, 163, 184)",
+     "status": "PASS"
+    },
+    {
+     "name": "내비 점 Status/Active/Primary",
+     "prop": "background-color",
+     "exp": [
+      47,
+      211,
+      216,
+      1
+     ],
+     "got": "rgb(47, 211, 216)",
+     "status": "PASS"
+    },
+    {
+     "name": "내비 라벨",
+     "prop": "color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    }
+   ],
+   "shape": [
+    {
+     "name": "카드 모서리 위쪽만 20",
+     "prop": "border-radius",
+     "exp": "20px 20px 0px 0px",
+     "got": "20px 20px 0px 0px",
+     "status": "PASS"
+    },
+    {
+     "name": "CTA 모서리 아래쪽만 20",
+     "prop": "border-radius",
+     "exp": "0px 0px 20px 20px",
+     "got": "0px 0px 20px 20px",
+     "status": "PASS"
+    },
+    {
+     "name": "CTA 그림자 y6 blur20 Teal 40%",
+     "prop": "box-shadow",
+     "exp": "rgba(25, 198, 209, 0.4) 0px 6px 20px 0px",
+     "got": "rgba(25, 198, 209, 0.4) 0px 6px 20px 0px",
+     "status": "PASS"
+    },
+    {
+     "name": "필 모서리 16",
+     "prop": "border-radius",
+     "exp": "16px",
+     "got": "16px",
+     "status": "PASS"
+    },
+    {
+     "name": "필 배경 흐림",
+     "prop": "backdrop-filter",
+     "exp": "blur(5px)",
+     "got": "blur(5px)",
+     "status": "PASS"
+    },
+    {
+     "name": "화면 배경 그라데이션 Navy 600→750→900",
+     "prop": "background-image",
+     "exp": "linear-gradient(rgb(15, 68, 87) 0%, rgb(12, 44, 68) 55%, rgb(10, 30, 51) 100%)",
+     "got": "linear-gradient(rgb(15, 68, 87) 0%, rgb(12, 44, 68) 55%, rgb(10, 30, 51) 100%)",
+     "status": "PASS"
+    },
+    {
+     "name": "Fade 그라데이션",
+     "prop": "background-image",
+     "exp": "rgb(12, 44, 68)",
+     "got": "linear-gradient(rgba(0, 0, 0, 0), rgb(12, 44, 68))",
+     "status": "PASS"
+    },
+    {
+     "name": "아이콘 원 그라데이션 Teal/400→Purple/500",
+     "prop": "background-image",
+     "exp": "linear-gradient(rgb(47, 211, 216), rgb(124, 108, 240))",
+     "got": "linear-gradient(rgb(47, 211, 216), rgb(124, 108, 240))",
+     "status": "PASS"
+    }
+   ],
+   "fontsLoaded": [
+    "Noto Sans KR 400",
+    "Noto Sans KR 500",
+    "Noto Sans KR 700"
+   ],
+   "images": [
+    {
+     "src": "/assets/night-forest-BcnUym2A.svg",
+     "ok": true,
+     "nat": [
+      390,
+      480
+     ],
+     "box": [
+      390,
+      480
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/breath-mesh-CFv9fb48.svg",
+     "ok": true,
+     "nat": [
+      390,
+      124
+     ],
+     "box": [
+      390,
+      124
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/logo-figure-MgsL-Xn-.svg",
+     "ok": true,
+     "nat": [
+      28,
+      33
+     ],
+     "box": [
+      28,
+      33
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/card-figure-DVgt5xvB.svg",
+     "ok": true,
+     "nat": [
+      30,
+      35
+     ],
+     "box": [
+      30,
+      35
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/nav-curve-B3SwaeYv.svg",
+     "ok": true,
+     "nat": [
+      390,
+      150
+     ],
+     "box": [
+      390,
+      150
+     ],
+     "alt": ""
+    }
+   ],
+   "inlineSvg": 4,
+   "remoteUrls": [],
+   "components": {
+    "wbuttons": [
+     [
+      "Main",
+      "Large",
+      "CardBottom",
+      "Default",
+      "명상 시작하기"
+     ]
+    ],
+    "switches": 0,
+    "oldButton": 0
+   },
+   "consoleErrors": []
+  },
+  "routine": {
+   "pos": [
+    {
+     "name": "인사말 1줄",
+     "kind": "text",
+     "exp": [
+      24,
+      100,
+      null,
+      31
+     ],
+     "got": [
+      24,
+      100,
+      189.3,
+      31
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "인사말 2줄",
+     "kind": "text",
+     "exp": [
+      24,
+      136,
+      null,
+      31
+     ],
+     "got": [
+      24,
+      136,
+      229.8,
+      31
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "상태 필",
+     "kind": "box",
+     "exp": [
+      24,
+      190,
+      174,
+      30
+     ],
+     "got": [
+      24,
+      190,
+      176.4,
+      30
+     ],
+     "status": "WARNING",
+     "worst": 0
+    },
+    {
+     "name": "타일 1",
+     "kind": "box",
+     "exp": [
+      24,
+      380,
+      106,
+      80
+     ],
+     "got": [
+      24,
+      380,
+      106,
+      80
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "타일 2",
+     "kind": "box",
+     "exp": [
+      142,
+      380,
+      106,
+      80
+     ],
+     "got": [
+      142,
+      380,
+      106,
+      80
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "타일 3",
+     "kind": "box",
+     "exp": [
+      260,
+      380,
+      106,
+      80
+     ],
+     "got": [
+      260,
+      380,
+      106,
+      80
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "타일 1 아이콘",
+     "kind": "box",
+     "exp": [
+      38,
+      392,
+      20,
+      20
+     ],
+     "got": [
+      38,
+      392,
+      20,
+      20
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "타일 1 라벨",
+     "kind": "text",
+     "exp": [
+      38,
+      418,
+      null,
+      13
+     ],
+     "got": [
+      38,
+      418,
+      20.3,
+      13
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "타일 1 값",
+     "kind": "text",
+     "exp": [
+      38,
+      434,
+      null,
+      18
+     ],
+     "got": [
+      38,
+      434,
+      73.2,
+      18
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "카드",
+     "kind": "box",
+     "exp": [
+      24,
+      472,
+      342,
+      146
+     ],
+     "got": [
+      24,
+      472,
+      342,
+      146
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "추가 아이콘",
+     "kind": "box",
+     "exp": [
+      305,
+      488,
+      14,
+      14
+     ],
+     "got": [
+      304.9,
+      486,
+      14,
+      14
+     ],
+     "status": "WARNING",
+     "worst": 2
+    },
+    {
+     "name": "추가 글자",
+     "kind": "text",
+     "exp": [
+      323,
+      486,
+      null,
+      14
+     ],
+     "got": [
+      322.9,
+      486,
+      22.1,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0.1
+    },
+    {
+     "name": "단계1 아이콘 원",
+     "kind": "box",
+     "exp": [
+      45,
+      514,
+      40,
+      40
+     ],
+     "got": [
+      45,
+      514,
+      40,
+      40
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "단계1 제목",
+     "kind": "text",
+     "exp": [
+      99,
+      515,
+      null,
+      18
+     ],
+     "got": [
+      99,
+      516,
+      59.4,
+      18
+     ],
+     "status": "PASS",
+     "worst": 1
+    },
+    {
+     "name": "Live dot",
+     "kind": "box",
+     "exp": [
+      164,
+      519,
+      10,
+      10
+     ],
+     "got": [
+      164.4,
+      520,
+      10,
+      10
+     ],
+     "status": "PASS",
+     "worst": 1
+    },
+    {
+     "name": "단계1 보조문구",
+     "kind": "text",
+     "exp": [
+      99,
+      537,
+      null,
+      14
+     ],
+     "got": [
+      99,
+      538,
+      158.9,
+      14
+     ],
+     "status": "PASS",
+     "worst": 1
+    },
+    {
+     "name": "단계1 시각(오른쪽 끝)",
+     "kind": "right",
+     "exp": [
+      346,
+      524,
+      null,
+      14
+     ],
+     "got": [
+      346,
+      524,
+      39.1,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "단계2 아이콘 원",
+     "kind": "box",
+     "exp": [
+      45,
+      568,
+      40,
+      40
+     ],
+     "got": [
+      45,
+      568,
+      40,
+      40
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "단계2 달 아이콘",
+     "kind": "box",
+     "exp": [
+      55,
+      578,
+      20,
+      20
+     ],
+     "got": [
+      55,
+      578,
+      20,
+      20
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "단계2 제목",
+     "kind": "text",
+     "exp": [
+      99,
+      569,
+      null,
+      18
+     ],
+     "got": [
+      99,
+      570,
+      73.2,
+      18
+     ],
+     "status": "PASS",
+     "worst": 1
+    },
+    {
+     "name": "단계2 보조문구",
+     "kind": "text",
+     "exp": [
+      99,
+      591,
+      null,
+      14
+     ],
+     "got": [
+      99,
+      592,
+      152.2,
+      14
+     ],
+     "status": "PASS",
+     "worst": 1
+    },
+    {
+     "name": "단계2 시각(오른쪽 끝)",
+     "kind": "right",
+     "exp": [
+      346,
+      578,
+      null,
+      14
+     ],
+     "got": [
+      346,
+      578,
+      39.1,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "CTA 버튼",
+     "kind": "box",
+     "exp": [
+      24,
+      618,
+      342,
+      50
+     ],
+     "got": [
+      24,
+      618,
+      342,
+      50
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "Breath Mesh",
+     "kind": "box",
+     "exp": [
+      0,
+      262,
+      390,
+      124
+     ],
+     "got": [
+      0,
+      262,
+      390,
+      124
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 활성 점",
+     "kind": "box",
+     "exp": [
+      49,
+      759,
+      6,
+      6
+     ],
+     "got": [
+      49,
+      759,
+      6,
+      6
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 라벨(가운데 x)",
+     "kind": "center",
+     "exp": [
+      52,
+      800,
+      null,
+      13
+     ],
+     "got": [
+      52,
+      800,
+      20.3,
+      13
+     ],
+     "status": "PASS",
+     "worst": 0
+    }
+   ],
+   "font": [
+    {
+     "name": "타일 라벨 inside/i3",
+     "exp": [
+      11,
+      400
+     ],
+     "got": [
+      11,
+      400
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "13px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "타일 값 inside/i1",
+     "exp": [
+      15,
+      700
+     ],
+     "got": [
+      15,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "18px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "추가 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "단계 제목 inside/i1",
+     "exp": [
+      15,
+      700
+     ],
+     "got": [
+      15,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "18px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "단계 설명 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "시각 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    }
+   ],
+   "color": [
+    {
+     "name": "타일 배경",
+     "prop": "background-color",
+     "exp": [
+      255,
+      255,
+      255,
+      0.1
+     ],
+     "got": "rgba(255, 255, 255, 0.1)",
+     "status": "PASS"
+    },
+    {
+     "name": "타일 아이콘 Icon/Brand/Primary",
+     "prop": "color",
+     "exp": [
+      47,
+      211,
+      216,
+      1
+     ],
+     "got": "rgb(47, 211, 216)",
+     "status": "PASS"
+    },
+    {
+     "name": "타일 라벨 Foreground/Inverse/Secondary",
+     "prop": "color",
+     "exp": [
+      255,
+      255,
+      255,
+      0.65
+     ],
+     "got": "rgba(255, 255, 255, 0.65)",
+     "status": "PASS"
+    },
+    {
+     "name": "추가 Foreground/Brand/Primary",
+     "prop": "color",
+     "exp": [
+      25,
+      198,
+      209,
+      1
+     ],
+     "got": "rgb(25, 198, 209)",
+     "status": "PASS"
+    },
+    {
+     "name": "추가 아이콘 Icon/Brand/Secondary",
+     "prop": "color",
+     "exp": [
+      25,
+      198,
+      209,
+      1
+     ],
+     "got": "rgb(25, 198, 209)",
+     "status": "PASS"
+    },
+    {
+     "name": "Live dot Status/Live/Primary",
+     "prop": "background-color",
+     "exp": [
+      61,
+      220,
+      132,
+      1
+     ],
+     "got": "rgb(61, 220, 132)",
+     "status": "PASS"
+    },
+    {
+     "name": "Live dot 테두리 Border/Inverse/Primary",
+     "prop": "border-top-color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    },
+    {
+     "name": "진행 시각 Foreground/Neutral/Primary",
+     "prop": "color",
+     "exp": [
+      18,
+      50,
+      74,
+      1
+     ],
+     "got": "rgb(18, 50, 74)",
+     "status": "PASS"
+    },
+    {
+     "name": "예정 제목 Foreground/Neutral/Disabled",
+     "prop": "color",
+     "exp": [
+      138,
+      153,
+      168,
+      1
+     ],
+     "got": "rgb(138, 153, 168)",
+     "status": "PASS"
+    },
+    {
+     "name": "예정 아이콘 Icon/Neutral/Disabled",
+     "prop": "color",
+     "exp": [
+      185,
+      185,
+      185,
+      1
+     ],
+     "got": "rgb(185, 185, 185)",
+     "status": "PASS"
+    },
+    {
+     "name": "예정 원 Surface/Neutral/Secondary",
+     "prop": "background-color",
+     "exp": [
+      232,
+      238,
+      243,
+      1
+     ],
+     "got": "rgb(232, 238, 243)",
+     "status": "PASS"
+    }
+   ],
+   "shape": [
+    {
+     "name": "타일 모서리 16",
+     "prop": "border-radius",
+     "exp": "16px",
+     "got": "16px",
+     "status": "PASS"
+    }
+   ],
+   "fontsLoaded": [
+    "Noto Sans KR 400",
+    "Noto Sans KR 500",
+    "Noto Sans KR 700"
+   ],
+   "images": [
+    {
+     "src": "/assets/night-forest-BcnUym2A.svg",
+     "ok": true,
+     "nat": [
+      390,
+      480
+     ],
+     "box": [
+      390,
+      480
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/breath-mesh-CFv9fb48.svg",
+     "ok": true,
+     "nat": [
+      390,
+      124
+     ],
+     "box": [
+      390,
+      124
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/logo-figure-MgsL-Xn-.svg",
+     "ok": true,
+     "nat": [
+      28,
+      33
+     ],
+     "box": [
+      28,
+      33
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/card-figure-DVgt5xvB.svg",
+     "ok": true,
+     "nat": [
+      30,
+      35
+     ],
+     "box": [
+      30,
+      35
+     ],
+     "alt": ""
+    },
+    {
+     "src": "data:image/svg+xml,%3csvg%20width='390'%20height='150'%20viewBox='0%200%20390%20150'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%20aria-hidden='true'%3e%3c!--%20Figma%20WFMv2%20'Nav%20bg'%20(2056:1197%20루틴,%202058:97%20설정%20—%20두%20화면이%20같은%20그림)%20SVG%20내보내기.%20홈(2056:1045)과%20별%20점%20위치가%20다르다%20--%3e%3cpath%20d='M0%2040H118C150%2040%20158%204%20195%204C232%204%20240%2040%20272%2040H390V150H0V40Z'%20fill='%23102C40'/%3e%3cpath%20d='M253.5%20127.5C253.997%20127.5%20254.4%20127.097%20254.4%20126.6C254.4%20126.103%20253.997%20125.7%20253.5%20125.7C253.003%20125.7%20252.6%20126.103%20252.6%20126.6C252.6%20127.097%20253.003%20127.5%20253.5%20127.5Z'%20fill='white'%20fill-opacity='0.36'/%3e%3cpath%20d='M89%20107C89.3866%20107%2089.7%20106.687%2089.7%20106.3C89.7%20105.913%2089.3866%20105.6%2089%20105.6C88.6134%20105.6%2088.3%20105.913%2088.3%20106.3C88.3%20106.687%2088.6134%20107%2089%20107Z'%20fill='white'%20fill-opacity='0.5'/%3e%3cpath%20d='M312.9%2048.6C313.563%2048.6%20314.1%2048.0628%20314.1%2047.4C314.1%2046.7373%20313.563%2046.2%20312.9%2046.2C312.237%2046.2%20311.7%2046.7373%20311.7%2047.4C311.7%2048.0628%20312.237%2048.6%20312.9%2048.6Z'%20fill='white'%20fill-opacity='0.81'/%3e%3cpath%20d='M371.6%2073.6C372.097%2073.6%20372.5%2073.197%20372.5%2072.7C372.5%2072.2029%20372.097%2071.8%20371.6%2071.8C371.103%2071.8%20370.7%2072.2029%20370.7%2072.7C370.7%2073.197%20371.103%2073.6%20371.6%2073.6Z'%20fill='white'%20fill-opacity='0.57'/%3e%3cpath%20d='M173.4%2082.5C173.842%2082.5%20174.2%2082.1418%20174.2%2081.7C174.2%2081.2582%20173.842%2080.9%20173.4%2080.9C172.958%2080.9%20172.6%2081.2582%20172.6%2081.7C172.6%2082.1418%20172.958%2082.5%20173.4%2082.5Z'%20fill='white'%20fill-opacity='0.79'/%3e%3cpath%20d='M45.9%20109.8C46.1762%20109.8%2046.4%20109.576%2046.4%20109.3C46.4%20109.024%2046.1762%20108.8%2045.9%20108.8C45.6239%20108.8%2045.4%20109.024%2045.4%20109.3C45.4%20109.576%2045.6239%20109.8%2045.9%20109.8Z'%20fill='white'%20fill-opacity='0.49'/%3e%3cpath%20d='M171.9%2076.9C172.563%2076.9%20173.1%2076.3627%20173.1%2075.7C173.1%2075.0373%20172.563%2074.5%20171.9%2074.5C171.237%2074.5%20170.7%2075.0373%20170.7%2075.7C170.7%2076.3627%20171.237%2076.9%20171.9%2076.9Z'%20fill='white'%20fill-opacity='0.69'/%3e%3cpath%20d='M286.7%2053.5C287.528%2053.5%20288.2%2052.8284%20288.2%2052C288.2%2051.1716%20287.528%2050.5%20286.7%2050.5C285.872%2050.5%20285.2%2051.1716%20285.2%2052C285.2%2052.8284%20285.872%2053.5%20286.7%2053.5Z'%20fill='white'%20fill-opacity='0.32'/%3e%3cpath%20d='M24.3%2058.5C25.1284%2058.5%2025.8%2057.8284%2025.8%2057C25.8%2056.1716%2025.1284%2055.5%2024.3%2055.5C23.4716%2055.5%2022.8%2056.1716%2022.8%2057C22.8%2057.8284%2023.4716%2058.5%2024.3%2058.5Z'%20fill='white'%20fill-opacity='0.35'/%3e%3cpath%20d='M304.4%2090.7C305.228%2090.7%20305.9%2090.0284%20305.9%2089.2C305.9%2088.3716%20305.228%2087.7%20304.4%2087.7C303.572%2087.7%20302.9%2088.3716%20302.9%2089.2C302.9%2090.0284%20303.572%2090.7%20304.4%2090.7Z'%20fill='white'%20fill-opacity='0.52'/%3e%3c/svg%3e",
+     "ok": true,
+     "nat": [
+      390,
+      150
+     ],
+     "box": [
+      390,
+      150
+     ],
+     "alt": ""
+    }
+   ],
+   "inlineSvg": 9,
+   "remoteUrls": [],
+   "components": {
+    "wbuttons": [
+     [
+      "Ghost",
+      "Small",
+      "Standalone",
+      "Default",
+      "추가"
+     ],
+     [
+      "Main",
+      "Large",
+      "CardBottom",
+      "Default",
+      "숨결 명상 이어하기"
+     ]
+    ],
+    "switches": 0,
+    "oldButton": 0
+   },
+   "consoleErrors": []
+  },
+  "settings": {
+   "pos": [
+    {
+     "name": "설정 제목",
+     "kind": "text",
+     "exp": [
+      24,
+      100,
+      null,
+      31
+     ],
+     "got": [
+      24,
+      100,
+      47.8,
+      31
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "설정 소개문구",
+     "kind": "text",
+     "exp": [
+      24,
+      141,
+      null,
+      14
+     ],
+     "got": [
+      24,
+      141,
+      146.2,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "그룹 1",
+     "kind": "box",
+     "exp": [
+      24,
+      179,
+      342,
+      143
+     ],
+     "got": [
+      24,
+      179,
+      342,
+      143
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "그룹 2",
+     "kind": "box",
+     "exp": [
+      24,
+      334,
+      342,
+      184
+     ],
+     "got": [
+      24,
+      334,
+      342,
+      184
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "그룹 3",
+     "kind": "box",
+     "exp": [
+      24,
+      530,
+      342,
+      127
+     ],
+     "got": [
+      24,
+      530,
+      342,
+      127
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "그룹 1 라벨",
+     "kind": "text",
+     "exp": [
+      44,
+      195,
+      null,
+      14
+     ],
+     "got": [
+      44,
+      195,
+      47.5,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "명상 알림 행",
+     "kind": "box",
+     "exp": [
+      44,
+      209,
+      302,
+      60
+     ],
+     "got": [
+      44,
+      209,
+      302,
+      60
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "알림 시간 행(구분선 포함)",
+     "kind": "box",
+     "exp": [
+      44,
+      269,
+      302,
+      45
+     ],
+     "got": [
+      44,
+      269,
+      302,
+      45
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "명상 알림 스위치",
+     "kind": "box",
+     "exp": [
+      286,
+      225,
+      60,
+      28
+     ],
+     "got": [
+      286,
+      225,
+      60,
+      28
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "호흡 가이드 스위치",
+     "kind": "box",
+     "exp": [
+      286,
+      423,
+      60,
+      28
+     ],
+     "got": [
+      286,
+      423,
+      60,
+      28
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "햅틱 피드백 스위치",
+     "kind": "box",
+     "exp": [
+      286,
+      472,
+      60,
+      28
+     ],
+     "got": [
+      286,
+      472,
+      60,
+      28
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "알림 시간 화살표",
+     "kind": "box",
+     "exp": [
+      332,
+      285,
+      14,
+      14
+     ],
+     "got": [
+      332,
+      285,
+      14,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "알림 시간 값(오른쪽 끝)",
+     "kind": "right",
+     "exp": [
+      322,
+      285,
+      null,
+      14
+     ],
+     "got": [
+      322,
+      285,
+      56.4,
+      14
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "명상 알림 제목",
+     "kind": "text",
+     "exp": [
+      44,
+      221.5,
+      null,
+      18
+     ],
+     "got": [
+      44,
+      221.5,
+      59.4,
+      18
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "명상 알림 설명",
+     "kind": "text",
+     "exp": [
+      44,
+      243.5,
+      null,
+      13
+     ],
+     "got": [
+      44,
+      243.5,
+      140.8,
+      13
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 활성 점",
+     "kind": "box",
+     "exp": [
+      335,
+      759,
+      6,
+      6
+     ],
+     "got": [
+      335,
+      759,
+      6,
+      6
+     ],
+     "status": "PASS",
+     "worst": 0
+    },
+    {
+     "name": "내비 라벨(가운데 x)",
+     "kind": "center",
+     "exp": [
+      338,
+      800,
+      null,
+      13
+     ],
+     "got": [
+      338,
+      800,
+      20.3,
+      13
+     ],
+     "status": "PASS",
+     "worst": 0
+    }
+   ],
+   "font": [
+    {
+     "name": "설정 제목 head/h2",
+     "exp": [
+      26,
+      700
+     ],
+     "got": [
+      26,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "31px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "소개 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "그룹 라벨 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "행 제목 inside/i1",
+     "exp": [
+      15,
+      700
+     ],
+     "got": [
+      15,
+      700
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "18px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "행 설명 inside/i3",
+     "exp": [
+      11,
+      400
+     ],
+     "got": [
+      11,
+      400
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "13px",
+     "ls": "normal",
+     "status": "PASS"
+    },
+    {
+     "name": "행 값 inside/i2",
+     "exp": [
+      12,
+      500
+     ],
+     "got": [
+      12,
+      500
+     ],
+     "family": "\"Noto Sans KR\", sans-serif",
+     "lh": "14px",
+     "ls": "normal",
+     "status": "PASS"
+    }
+   ],
+   "color": [
+    {
+     "name": "소개 Foreground/Inverse/Tertiary",
+     "prop": "color",
+     "exp": [
+      192,
+      216,
+      224,
+      1
+     ],
+     "got": "rgb(192, 216, 224)",
+     "status": "PASS"
+    },
+    {
+     "name": "그룹 배경",
+     "prop": "background-color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    },
+    {
+     "name": "그룹 라벨",
+     "prop": "color",
+     "exp": [
+      124,
+      108,
+      240,
+      1
+     ],
+     "got": "rgb(124, 108, 240)",
+     "status": "PASS"
+    },
+    {
+     "name": "행 제목",
+     "prop": "color",
+     "exp": [
+      18,
+      50,
+      74,
+      1
+     ],
+     "got": "rgb(18, 50, 74)",
+     "status": "PASS"
+    },
+    {
+     "name": "행 설명",
+     "prop": "color",
+     "exp": [
+      107,
+      124,
+      140,
+      1
+     ],
+     "got": "rgb(107, 124, 140)",
+     "status": "PASS"
+    },
+    {
+     "name": "구분선 Border/Neutral/Subtle",
+     "prop": "border-top-color",
+     "exp": [
+      234,
+      240,
+      243,
+      1
+     ],
+     "got": "rgb(234, 240, 243)",
+     "status": "PASS"
+    },
+    {
+     "name": "화살표 Icon/Neutral/Secondary",
+     "prop": "color",
+     "exp": [
+      124,
+      146,
+      159,
+      1
+     ],
+     "got": "rgb(124, 146, 159)",
+     "status": "PASS"
+    },
+    {
+     "name": "스위치 On Surface/Brand/Primary",
+     "prop": "background-color",
+     "exp": [
+      25,
+      198,
+      209,
+      1
+     ],
+     "got": "rgb(25, 198, 209)",
+     "status": "PASS"
+    },
+    {
+     "name": "스위치 Off Surface/Neutral/Disabled",
+     "prop": "background-color",
+     "exp": [
+      204,
+      216,
+      223,
+      1
+     ],
+     "got": "rgb(204, 216, 223)",
+     "status": "PASS"
+    },
+    {
+     "name": "스위치 테두리 (대응표 → Border/Neutral/Primary)",
+     "prop": "border-top-color",
+     "exp": [
+      194,
+      205,
+      221,
+      1
+     ],
+     "got": "rgb(194, 205, 221)",
+     "status": "PASS"
+    },
+    {
+     "name": "손잡이 Surface/Neutral/Primary",
+     "prop": "background-color",
+     "exp": [
+      255,
+      255,
+      255,
+      1
+     ],
+     "got": "rgb(255, 255, 255)",
+     "status": "PASS"
+    }
+   ],
+   "shape": [
+    {
+     "name": "그룹 모서리 20",
+     "prop": "border-radius",
+     "exp": "20px",
+     "got": "20px",
+     "status": "PASS"
+    },
+    {
+     "name": "손잡이 그림자 y1 blur3 22%",
+     "prop": "box-shadow",
+     "exp": "rgba(0, 0, 0, 0.22) 0px 1px 3px 0px",
+     "got": "rgba(0, 0, 0, 0.22) 0px 1px 3px 0px",
+     "status": "PASS"
+    },
+    {
+     "name": "스위치 모서리 9999",
+     "prop": "border-radius",
+     "exp": "9999px",
+     "got": "9999px",
+     "status": "PASS"
+    }
+   ],
+   "fontsLoaded": [
+    "Noto Sans KR 400",
+    "Noto Sans KR 500",
+    "Noto Sans KR 700"
+   ],
+   "images": [
+    {
+     "src": "/assets/night-forest-BcnUym2A.svg",
+     "ok": true,
+     "nat": [
+      390,
+      480
+     ],
+     "box": [
+      390,
+      480
+     ],
+     "alt": ""
+    },
+    {
+     "src": "/assets/logo-figure-MgsL-Xn-.svg",
+     "ok": true,
+     "nat": [
+      28,
+      33
+     ],
+     "box": [
+      28,
+      33
+     ],
+     "alt": ""
+    },
+    {
+     "src": "data:image/svg+xml,%3csvg%20width='390'%20height='150'%20viewBox='0%200%20390%20150'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%20aria-hidden='true'%3e%3c!--%20Figma%20WFMv2%20'Nav%20bg'%20(2056:1197%20루틴,%202058:97%20설정%20—%20두%20화면이%20같은%20그림)%20SVG%20내보내기.%20홈(2056:1045)과%20별%20점%20위치가%20다르다%20--%3e%3cpath%20d='M0%2040H118C150%2040%20158%204%20195%204C232%204%20240%2040%20272%2040H390V150H0V40Z'%20fill='%23102C40'/%3e%3cpath%20d='M253.5%20127.5C253.997%20127.5%20254.4%20127.097%20254.4%20126.6C254.4%20126.103%20253.997%20125.7%20253.5%20125.7C253.003%20125.7%20252.6%20126.103%20252.6%20126.6C252.6%20127.097%20253.003%20127.5%20253.5%20127.5Z'%20fill='white'%20fill-opacity='0.36'/%3e%3cpath%20d='M89%20107C89.3866%20107%2089.7%20106.687%2089.7%20106.3C89.7%20105.913%2089.3866%20105.6%2089%20105.6C88.6134%20105.6%2088.3%20105.913%2088.3%20106.3C88.3%20106.687%2088.6134%20107%2089%20107Z'%20fill='white'%20fill-opacity='0.5'/%3e%3cpath%20d='M312.9%2048.6C313.563%2048.6%20314.1%2048.0628%20314.1%2047.4C314.1%2046.7373%20313.563%2046.2%20312.9%2046.2C312.237%2046.2%20311.7%2046.7373%20311.7%2047.4C311.7%2048.0628%20312.237%2048.6%20312.9%2048.6Z'%20fill='white'%20fill-opacity='0.81'/%3e%3cpath%20d='M371.6%2073.6C372.097%2073.6%20372.5%2073.197%20372.5%2072.7C372.5%2072.2029%20372.097%2071.8%20371.6%2071.8C371.103%2071.8%20370.7%2072.2029%20370.7%2072.7C370.7%2073.197%20371.103%2073.6%20371.6%2073.6Z'%20fill='white'%20fill-opacity='0.57'/%3e%3cpath%20d='M173.4%2082.5C173.842%2082.5%20174.2%2082.1418%20174.2%2081.7C174.2%2081.2582%20173.842%2080.9%20173.4%2080.9C172.958%2080.9%20172.6%2081.2582%20172.6%2081.7C172.6%2082.1418%20172.958%2082.5%20173.4%2082.5Z'%20fill='white'%20fill-opacity='0.79'/%3e%3cpath%20d='M45.9%20109.8C46.1762%20109.8%2046.4%20109.576%2046.4%20109.3C46.4%20109.024%2046.1762%20108.8%2045.9%20108.8C45.6239%20108.8%2045.4%20109.024%2045.4%20109.3C45.4%20109.576%2045.6239%20109.8%2045.9%20109.8Z'%20fill='white'%20fill-opacity='0.49'/%3e%3cpath%20d='M171.9%2076.9C172.563%2076.9%20173.1%2076.3627%20173.1%2075.7C173.1%2075.0373%20172.563%2074.5%20171.9%2074.5C171.237%2074.5%20170.7%2075.0373%20170.7%2075.7C170.7%2076.3627%20171.237%2076.9%20171.9%2076.9Z'%20fill='white'%20fill-opacity='0.69'/%3e%3cpath%20d='M286.7%2053.5C287.528%2053.5%20288.2%2052.8284%20288.2%2052C288.2%2051.1716%20287.528%2050.5%20286.7%2050.5C285.872%2050.5%20285.2%2051.1716%20285.2%2052C285.2%2052.8284%20285.872%2053.5%20286.7%2053.5Z'%20fill='white'%20fill-opacity='0.32'/%3e%3cpath%20d='M24.3%2058.5C25.1284%2058.5%2025.8%2057.8284%2025.8%2057C25.8%2056.1716%2025.1284%2055.5%2024.3%2055.5C23.4716%2055.5%2022.8%2056.1716%2022.8%2057C22.8%2057.8284%2023.4716%2058.5%2024.3%2058.5Z'%20fill='white'%20fill-opacity='0.35'/%3e%3cpath%20d='M304.4%2090.7C305.228%2090.7%20305.9%2090.0284%20305.9%2089.2C305.9%2088.3716%20305.228%2087.7%20304.4%2087.7C303.572%2087.7%20302.9%2088.3716%20302.9%2089.2C302.9%2090.0284%20303.572%2090.7%20304.4%2090.7Z'%20fill='white'%20fill-opacity='0.52'/%3e%3c/svg%3e",
+     "ok": true,
+     "nat": [
+      390,
+      150
+     ],
+     "box": [
+      390,
+      150
+     ],
+     "alt": ""
+    }
+   ],
+   "inlineSvg": 8,
+   "remoteUrls": [],
+   "components": {
+    "wbuttons": [],
+    "switches": 3,
+    "oldButton": 0
+   },
+   "consoleErrors": []
+  }
+ },
+ "pixel": [
+  {
+   "screen": "home",
+   "pixels": 329160,
+   "diffOver40Pct": 2.08,
+   "meanDiff": 4.34
+  },
+  {
+   "screen": "routine",
+   "pixels": 329160,
+   "diffOver40Pct": 2.98,
+   "meanDiff": 5.78
+  },
+  {
+   "screen": "settings",
+   "pixels": 329160,
+   "diffOver40Pct": 1.34,
+   "meanDiff": 2.09
+  }
+ ],
+ "wbutton": {
+  "sizes": [
+   {
+    "v": "Main/Large/Standalone/Default",
+    "exp": [
+     32,
+     32,
+     137,
+     50
+    ],
+    "got": [
+     32,
+     32,
+     137,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Main/Large/CardBottom/Default",
+    "exp": [
+     260,
+     32,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     32,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Main/Small/Standalone/Default",
+    "exp": [
+     650,
+     41,
+     99,
+     32
+    ],
+    "got": [
+     650,
+     41,
+     99.6,
+     32
+    ],
+    "status": "PASS",
+    "worst": 0.6
+   },
+   {
+    "v": "Main/Large/Standalone/Disabled",
+    "exp": [
+     32,
+     122,
+     137,
+     50
+    ],
+    "got": [
+     32,
+     122,
+     137,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Main/Large/CardBottom/Disabled",
+    "exp": [
+     260,
+     122,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     122,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Main/Small/Standalone/Disabled",
+    "exp": [
+     650,
+     131,
+     99,
+     32
+    ],
+    "got": [
+     650,
+     131,
+     99.6,
+     32
+    ],
+    "status": "PASS",
+    "worst": 0.6
+   },
+   {
+    "v": "Alternative/Large/Standalone/Default",
+    "exp": [
+     32,
+     212,
+     137,
+     50
+    ],
+    "got": [
+     32,
+     212,
+     137,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Alternative/Large/CardBottom/Default",
+    "exp": [
+     260,
+     212,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     212,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Alternative/Small/Standalone/Default",
+    "exp": [
+     650,
+     221,
+     99,
+     32
+    ],
+    "got": [
+     650,
+     221,
+     99.6,
+     32
+    ],
+    "status": "PASS",
+    "worst": 0.6
+   },
+   {
+    "v": "Alternative/Large/Standalone/Disabled",
+    "exp": [
+     32,
+     302,
+     137,
+     50
+    ],
+    "got": [
+     32,
+     302,
+     137,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Alternative/Large/CardBottom/Disabled",
+    "exp": [
+     260,
+     302,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     302,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Alternative/Small/Standalone/Disabled",
+    "exp": [
+     650,
+     311,
+     99,
+     32
+    ],
+    "got": [
+     650,
+     311,
+     99.6,
+     32
+    ],
+    "status": "PASS",
+    "worst": 0.6
+   },
+   {
+    "v": "Outlined/Large/Standalone/Default",
+    "exp": [
+     32,
+     392,
+     137,
+     50
+    ],
+    "got": [
+     32,
+     392,
+     137,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Outlined/Large/CardBottom/Default",
+    "exp": [
+     260,
+     392,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     392,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Outlined/Small/Standalone/Default",
+    "exp": [
+     650,
+     401,
+     99,
+     32
+    ],
+    "got": [
+     650,
+     401,
+     99.6,
+     32
+    ],
+    "status": "PASS",
+    "worst": 0.6
+   },
+   {
+    "v": "Outlined/Large/Standalone/Disabled",
+    "exp": [
+     32,
+     482,
+     137,
+     50
+    ],
+    "got": [
+     32,
+     482,
+     137,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Outlined/Large/CardBottom/Disabled",
+    "exp": [
+     260,
+     482,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     482,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Outlined/Small/Standalone/Disabled",
+    "exp": [
+     650,
+     491,
+     99,
+     32
+    ],
+    "got": [
+     650,
+     491,
+     99.6,
+     32
+    ],
+    "status": "PASS",
+    "worst": 0.6
+   },
+   {
+    "v": "Ghost/Large/Standalone/Default",
+    "exp": [
+     32,
+     572,
+     135,
+     50
+    ],
+    "got": [
+     32,
+     572,
+     137,
+     50
+    ],
+    "status": "WARNING",
+    "worst": 2
+   },
+   {
+    "v": "Ghost/Large/CardBottom/Default",
+    "exp": [
+     260,
+     572,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     572,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Ghost/Small/Standalone/Default",
+    "exp": [
+     650,
+     581,
+     97,
+     32
+    ],
+    "got": [
+     650,
+     581,
+     99.6,
+     32
+    ],
+    "status": "FAIL",
+    "worst": 2.6
+   },
+   {
+    "v": "Ghost/Large/Standalone/Disabled",
+    "exp": [
+     32,
+     662,
+     135,
+     50
+    ],
+    "got": [
+     32,
+     662,
+     137,
+     50
+    ],
+    "status": "WARNING",
+    "worst": 2
+   },
+   {
+    "v": "Ghost/Large/CardBottom/Disabled",
+    "exp": [
+     260,
+     662,
+     342,
+     50
+    ],
+    "got": [
+     260,
+     662,
+     342,
+     50
+    ],
+    "status": "PASS",
+    "worst": 0
+   },
+   {
+    "v": "Ghost/Small/Standalone/Disabled",
+    "exp": [
+     650,
+     671,
+     97,
+     32
+    ],
+    "got": [
+     650,
+     671,
+     99.6,
+     32
+    ],
+    "status": "FAIL",
+    "worst": 2.6
+   }
+  ],
+  "pixel": {
+   "screen": "wbutton_set",
+   "pixels": 581064,
+   "diffOver40Pct": 0.99,
+   "meanDiff": 1.34
+  }
+ }
+}

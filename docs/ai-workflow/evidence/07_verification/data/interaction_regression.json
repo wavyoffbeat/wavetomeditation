@@ -1,0 +1,240 @@
+{
+ "nav": {
+  "url": "/routine",
+  "vt": 1,
+  "title": "루틴 · Wave To Meditate",
+  "focus": "H1 편안한 밤 되세요,잠들",
+  "current": "루틴",
+  "anims": [
+   {
+    "p": "::view-transition-group(breath-mesh)",
+    "d": 240,
+    "n": "-ua-view-transition-group-anim-breath-mesh"
+   },
+   {
+    "p": "::view-transition-group(nav-active-dot)",
+    "d": 240,
+    "n": "-ua-view-transition-group-anim-nav-active-dot"
+   },
+   {
+    "p": "::view-transition-group(screen)",
+    "d": 240,
+    "n": "-ua-view-transition-group-anim-screen"
+   },
+   {
+    "p": "::view-transition-group(root)",
+    "d": 240,
+    "n": "-ua-view-transition-group-anim-root"
+   },
+   {
+    "p": "::view-transition-new(root)",
+    "d": 240,
+    "n": "-ua-view-transition-fade-in"
+   },
+   {
+    "p": "::view-transition-new(root)",
+    "d": 240,
+    "n": "-ua-mix-blend-mode-plus-lighter"
+   },
+   {
+    "p": "::view-transition-old(root)",
+    "d": 240,
+    "n": "-ua-view-transition-fade-out"
+   },
+   {
+    "p": "::view-transition-old(root)",
+    "d": 240,
+    "n": "-ua-mix-blend-mode-plus-lighter"
+   },
+   {
+    "p": "::view-transition-new(breath-mesh)",
+    "d": 240,
+    "n": "-ua-view-transition-fade-in"
+   },
+   {
+    "p": "::view-transition-new(breath-mesh)",
+    "d": 240,
+    "n": "-ua-mix-blend-mode-plus-lighter"
+   },
+   {
+    "p": "::view-transition-old(breath-mesh)",
+    "d": 240,
+    "n": "-ua-view-transition-fade-out"
+   },
+   {
+    "p": "::view-transition-old(breath-mesh)",
+    "d": 240,
+    "n": "-ua-mix-blend-mode-plus-lighter"
+   },
+   {
+    "p": "::view-transition-new(screen)",
+    "d": 240,
+    "n": "vt-rise-in"
+   },
+   {
+    "p": "::view-transition-old(screen)",
+    "d": 240,
+    "n": "vt-fade-out"
+   },
+   {
+    "p": "::view-transition-new(nav-active-dot)",
+    "d": 240,
+    "n": "-ua-view-transition-fade-in"
+   },
+   {
+    "p": "::view-transition-new(nav-active-dot)",
+    "d": 240,
+    "n": "-ua-mix-blend-mode-plus-lighter"
+   },
+   {
+    "p": "::view-transition-old(nav-active-dot)",
+    "d": 240,
+    "n": "-ua-view-transition-fade-out"
+   },
+   {
+    "p": "::view-transition-old(nav-active-dot)",
+    "d": 240,
+    "n": "-ua-mix-blend-mode-plus-lighter"
+   }
+  ]
+ },
+ "tabOrderSettings": [
+  "BUTTON:알림",
+  "switch:",
+  "BUTTON:알림 시간오후 10",
+  "BUTTON:배경 사운드잔잔한 ",
+  "switch:",
+  "switch:",
+  "BUTTON:도움말 및 문의",
+  "BUTTON:앱 정보버전 1.0",
+  "A:루틴",
+  "A:홈",
+  "A:설정",
+  "BODY:Wave To Me",
+  "BUTTON:알림",
+  "switch:"
+ ],
+ "hapticsAfterSpace": "true",
+ "switchNames": [
+  "명상 알림=true",
+  "호흡 가이드=true",
+  "햅틱 피드백=true"
+ ],
+ "hapticsAfterReturn": "true",
+ "announceSettings": "알림 시간 설정 기능은 준비 중이에요.",
+ "announceHome": "명상 재생 기능은 준비 중이에요.",
+ "announceBell": "알림 기능은 준비 중이에요.",
+ "unknownPath": "/",
+ "reducedMotion": {
+  "vt": 1,
+  "anims": [
+   {
+    "p": "::view-transition-new(root)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-old(root)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-new(breath-mesh)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-old(breath-mesh)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-new(screen)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-old(screen)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-new(nav-active-dot)",
+    "d": 120,
+    "n": "vt-fade-only"
+   },
+   {
+    "p": "::view-transition-old(nav-active-dot)",
+    "d": 120,
+    "n": "vt-fade-only"
+   }
+  ]
+ },
+ "noVT": {
+  "url": "/settings",
+  "h1": "설정",
+  "supported": false
+ },
+ "axe": {
+  "/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 4,
+    "targets": [
+     "#_r_0_ | Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background col",
+     ".card__meta | Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background col",
+     ".featured-session__description | Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background col",
+     ".wbutton__label | Element has insufficient color contrast of 2.09 (foreground color: #ffffff, background col"
+    ]
+   }
+  ],
+  "/routine": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 7,
+    "targets": [
+     "#_r_0_ | Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background col",
+     "button[aria-label=\"오늘 밤의 흐름에 추가\"] > .wbutton__label | Element has insufficient color contrast of 2.09 (foreground color: #19c6d1, background col",
+     "li[data-status=\"live\"] > .timeline__text > .timeline__description | Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background col",
+     "li[data-status=\"upcoming\"] > .timeline__text > .timeline__title | Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background col",
+     "li[data-status=\"upcoming\"] > .timeline__text > .timeline__description | Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background col",
+     "time[datetime=\"23:00\"] | Element has insufficient color contrast of 2.91 (foreground color: #8a99a8, background col"
+    ]
+   }
+  ],
+  "/settings": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "n": 7,
+    "targets": [
+     "#_r_0_ | Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background col",
+     "#_r_2_ | Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background col",
+     "section[aria-labelledby=\"_r_0_\"] > .settings-group__rows > .settings-row[data-size=\"default\"] > .settings-row__button > .settings-row__value | Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background col",
+     "#_r_3_ | Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background col",
+     ".settings-row[data-size=\"comfortable\"]:nth-child(1) > .settings-row__button > .settings-row__value | Element has insufficient color contrast of 4.29 (foreground color: #6b7c8c, background col",
+     "#_r_8_ | Element has insufficient color contrast of 3.99 (foreground color: #7c6cf0, background col"
+    ]
+   }
+  ]
+ },
+ "zoom200": [
+  {
+   "path": "/",
+   "hScroll": false,
+   "sw": 195
+  },
+  {
+   "path": "/routine",
+   "hScroll": false,
+   "sw": 195
+  },
+  {
+   "path": "/settings",
+   "hScroll": false,
+   "sw": 195
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+@layer components {
+  .state-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-gap-default);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .state-tile {
+    --tile-inset-left: var(--spacing-tile-inset-left);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: var(--size-tile-height);
+    /* 시안: 아이콘 위 12, 아이콘–라벨 6, 라벨–값 3 (테두리 1 포함) */
+    padding: calc(var(--spacing-tile-inset-top) - var(--size-border-default)) var(--spacing-inline-sm)
+      calc(var(--spacing-inline-sm) - var(--size-border-default)) calc(var(--tile-inset-left) - var(--size-border-default));
+    border: var(--size-border-default) solid var(--border-glass-primary);
+    border-radius: var(--radius-container-md);
+    background: var(--surface-glass-primary);
+    backdrop-filter: var(--elevation-glass-blur);
+    overflow: hidden;
+  }
+
+  .state-tile__icon {
+    display: flex;
+    width: var(--size-icon-sm);
+    height: var(--size-icon-sm);
+    color: var(--icon-brand-primary);
+  }
+
+  .state-tile__icon > svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .state-tile__label {
+    margin-top: var(--spacing-inline-xs);
+    font: var(--text-caption-regular);
+    color: var(--foreground-inverse-secondary);
+  }
+
+  .state-tile__value {
+    margin-top: calc(var(--spacing-stack-xxs) - var(--size-border-default));
+    max-width: 100%;
+    font: var(--text-title-bold);
+    color: var(--foreground-inverse-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* 03 결정 3-1: XS(앱 열 360 미만)에서는 타일 좌측 여백을 12로 줄인다 */
+  @container app (max-width: 359px) {
+    .state-tile {
+      --tile-inset-left: var(--spacing-pill-inset-left);
+      /* 시안 글자는 왼쪽 정렬이라 오른쪽 여백을 빼서 "깊어지는 중"이 잘리지 않게 한다 */
+      padding-right: 0;
+    }
+  }
+}

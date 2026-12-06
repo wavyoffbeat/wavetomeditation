@@ -1,0 +1,42 @@
+{
+  "description": "Figma에서 승인 목록(DESIGN.md, Atomic·Semantic·Layout) 밖의 이름으로 쓰인 변수·스타일을 코드 토큰 이름으로 바꾸는 대응표. 03 결정 D2. 대응 대상이 tokens.css 또는 pending-tokens.css에 없으면 npm run tokens가 실패한다.",
+  "source": "Figma WFMv2 / WaveToMeditate_Settings_v2 (2058:8) get_variable_defs, 2026-12-06",
+  "map": [
+    {
+      "figma": "border-neutral-strong",
+      "figmaValue": "#C2CDDD",
+      "code": "--border-neutral-primary",
+      "confidence": "high",
+      "reason": "값이 같고 DESIGN.md의 승인 이름"
+    },
+    {
+      "figma": "spacing-scale-05",
+      "figmaValue": "5",
+      "code": "--spacing-switch-inset-left",
+      "confidence": "high",
+      "reason": "토큰 계획 Spacing/Switch/InsetLeft = 5"
+    },
+    {
+      "figma": "spacing-scale-10",
+      "figmaValue": "10",
+      "code": null,
+      "candidates": ["--spacing-switch-inset-right", "--spacing-inline-md", "--spacing-stack-sm"],
+      "confidence": "unresolved",
+      "reason": "토큰 계획에 값 10인 이름이 셋. 쓰인 레이어를 Figma에서 확인하기 전까지 확정하지 않음 (03 미해결 2)"
+    },
+    {
+      "figma": "radius-control-full",
+      "figmaValue": "9999",
+      "code": "--radius-control-full",
+      "confidence": "high",
+      "reason": "토큰 계획 Radius/Control/Full"
+    },
+    {
+      "figma": "Elevation/Raised/Small",
+      "figmaValue": "DROP_SHADOW #00000038 y1 r3",
+      "code": "--elevation-neutral-knob",
+      "confidence": "high",
+      "reason": "토큰 계획 Elevation/Neutral/Knob (y1 blur3 Black 22%)와 값이 같음"
+    }
+  ]
+}

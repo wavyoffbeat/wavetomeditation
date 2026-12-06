@@ -1,0 +1,131 @@
+@layer layout {
+  /* 화면 배경 그라데이션 (Background/Brand/Primary). 앱 열 바깥(600 이상)도 같은 배경으로 이어진다 (03 결정 3-1) */
+  body {
+    background: var(--background-brand-primary) fixed;
+    color: var(--foreground-inverse-primary);
+  }
+
+  .app-root {
+    position: relative;
+    min-height: 100dvh;
+  }
+
+  /* 앱 열: 최대 430, 가운데 정렬 (03 결정 3-1) */
+  .app,
+  .app-backdrop,
+  .bottom-nav {
+    width: min(100%, var(--size-app-max-width));
+    margin-inline: auto;
+  }
+
+  .app {
+    position: relative;
+    z-index: 1;
+    min-height: 100dvh;
+    container: app / inline-size;
+  }
+
+  /* ---------- 배경층 ---------- */
+  .app-backdrop {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 0;
+    container-type: inline-size;
+    pointer-events: none;
+  }
+
+  .hero {
+    /* 시안 1px = 앱 열 폭 / 390 */
+    --u: calc(100cqw / var(--layout-design-width));
+    position: relative;
+    width: 100%;
+    height: calc(var(--layout-hero-height) * var(--u));
+    overflow: hidden;
+  }
+
+  .hero__forest {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero__mesh {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: calc(var(--layout-hero-mesh-height) * var(--u));
+    top: calc(var(--layout-hero-mesh-top-home) * var(--u));
+    view-transition-name: breath-mesh;
+  }
+
+  [data-tab='routine'] .hero__mesh {
+    top: calc(var(--layout-hero-mesh-top-routine) * var(--u));
+  }
+
+  .hero__fade {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: calc(var(--layout-hero-fade-top) * var(--u));
+    height: calc(var(--layout-hero-fade-height) * var(--u));
+    background: var(--background-brand-fade);
+  }
+
+  /* ---------- 본문 ---------- */
+  .app__main {
+    outline: none;
+  }
+
+  /* 화면 공통: 위 100(헤더 아래), 아래는 내비 높이 + 화면별 간격 (03 결정 3-2) */
+  .screen {
+    --nav-height: calc(var(--layout-nav-height) * 100cqw / var(--layout-design-width));
+    --dock-gap: var(--spacing-scroll-end);
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    padding-top: calc(var(--spacing-screen-content-top) + env(safe-area-inset-top));
+    padding-inline: var(--spacing-screen-horizontal);
+    padding-bottom: calc(var(--nav-height) + var(--dock-gap) + env(safe-area-inset-bottom));
+    view-transition-name: screen;
+  }
+
+  /* 03 결정 3-1: XS(앱 열 360 미만) 좌우 여백 16 */
+  @container app (max-width: 359px) {
+    .screen {
+      padding-inline: var(--spacing-screen-horizontal-xs);
+    }
+  }
+
+  .screen:focus {
+    outline: none;
+  }
+
+  /* 인사말 · 상태 필 (홈, 루틴) */
+  .greeting {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-stack-greeting-line);
+    margin: 0;
+    font: var(--text-display-bold);
+    color: var(--foreground-inverse-primary);
+  }
+
+  .greeting__line--regular {
+    font: var(--text-display-regular);
+  }
+
+  .greeting:focus {
+    outline: none;
+  }
+
+  .greeting + .status-pill {
+    align-self: flex-start;
+    margin-top: var(--spacing-stack-greeting);
+  }
+
+  /* 인사말과 카드 사이 남는 높이. 최소 24를 두고, 화면이 짧으면 본문이 스크롤된다 (03 결정 3-2 Short) */
+  .screen__spacer {
+    flex: 1 0 var(--spacing-section-gap);
+  }
+}
