@@ -1,0 +1,22 @@
+# OS · 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# 로그 · 임시
+*.log
+*.tmp
+
+# 의존성 (이 프로젝트는 사용하지 않음, 실수 방지)
+node_modules/
+
+# Claude Code 로컬 설정 (개인 권한 설정은 올리지 않음, launch.json만 공유)
+.claude/*
+!.claude/launch.json
+
+# 환경 변수 · 비밀키
+.env
+.env.*

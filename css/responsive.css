@@ -1,0 +1,248 @@
+/* =========================================================
+   Responsive
+   - 모바일  (< 768px)   : Figma 그대로, 폭에 맞춰 늘어남
+   - 태블릿 (768–1023px) : 모바일 화면을 480px로 가운데 정렬
+   - PC     (≥ 1024px)  : 넓은 레이아웃 (사이드 내비 + 2단)
+   ========================================================= */
+
+/* ---------- 모바일 상한 / 태블릿 ---------- */
+@media (min-width: 481px) and (max-width: 1023.98px) {
+  .main { max-width: 480px; margin: 0 auto; }
+  .tabbar { max-width: 480px; }
+  .toast { max-width: 432px; }
+}
+
+/* =========================================================
+   PC
+   ========================================================= */
+@media (min-width: 1024px) {
+
+  /* ---------- 셸 ---------- */
+  body[data-shell="app"] .app {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+  .tabbar { display: none; }
+  .toast { bottom: 40px; }
+
+  /* ---------- 사이드 내비 ---------- */
+  body[data-shell="app"] .sidenav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    height: 100vh;
+    padding: 40px 20px 32px;
+    border-right: 1px solid var(--border-glass-primary);
+    background: var(--surface-glass-primary);
+  }
+  .sidenav__brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 8px;
+    color: var(--foreground-inverse-primary);
+  }
+  .sidenav__brand img { width: 34px; height: 34px; }
+  .sidenav__items { display: flex; flex-direction: column; gap: 4px; }
+  .sidenav__item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 48px;
+    padding: 0 14px;
+    border-radius: 16px;
+    color: var(--foreground-inverse-secondary);
+    transition: background-color .15s, color .15s;
+  }
+  .sidenav__item:hover { background: var(--surface-glass-primary); color: var(--foreground-inverse-primary); }
+  .sidenav__item.is-active {
+    background: var(--surface-glass-primary);
+    color: var(--foreground-inverse-primary);
+    box-shadow: inset 0 0 0 1px var(--border-glass-primary);
+  }
+  .sidenav__icon { width: 24px; height: 24px; }
+  .sidenav__icon--on { display: none; }
+  .sidenav__item.is-active .sidenav__icon--on { display: block; }
+  .sidenav__item.is-active .sidenav__icon--off { display: none; }
+  .sidenav__foot { margin-top: auto; padding: 0 8px; color: var(--foreground-inverse-tertiary); }
+
+  /* ---------- 앱 화면 공통 ---------- */
+  .main { width: 100%; max-width: 1216px; padding: 0 48px; margin: 0 auto; }
+  body[data-shell="auth"] .main { max-width: none; padding: 0; }
+
+  .screen--app .app-header { height: 0; margin: 0; padding: 0; }
+  .screen--app .app-header__logo,
+  .screen--app .app-header__name { display: none; }
+  .screen--app .app-header__bell {
+    position: fixed;
+    top: 28px;
+    right: 36px;
+    z-index: 5;
+  }
+
+  /* ---------- 장면(Scene) 패널 ---------- */
+  .screen--home .scene,
+  .screen--routine .scene,
+  .screen--auth .scene {
+    grid-area: hero;
+    position: relative;
+    inset: auto;
+    top: auto;
+    height: auto;
+    min-height: 560px;
+    overflow: hidden;
+    border: 1px solid var(--border-glass-primary);
+    border-radius: 28px;
+    background: linear-gradient(180deg, var(--window-600) 0%, var(--window-750) 100%);
+    container-type: inline-size;
+  }
+  .screen--home .scene__forest,
+  .screen--routine .scene__forest,
+  .screen--auth .scene__forest {
+    left: 0;
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    transform: none;
+  }
+  .screen--home .scene__mesh,
+  .screen--routine .scene__mesh,
+  .screen--auth .scene__mesh {
+    top: auto;
+    bottom: calc(100cqw * 12 / 390);
+    width: calc(100cqw * 414 / 390);
+    height: auto;
+  }
+  .screen--home .scene__fade,
+  .screen--routine .scene__fade,
+  .screen--auth .scene__fade {
+    top: auto;
+    bottom: 0;
+    height: calc(100cqw * 130 / 390);
+  }
+  /* PC 패널에서는 일러스트를 흐리게 두지 않음 */
+  .screen--auth .scene--dim .scene__forest,
+  .screen--auth .scene--dim .scene__mesh,
+  .screen--auth .scene--dim .scene__fade { opacity: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    .screen--auth .scene--dim .scene__mesh { animation: breath 8s ease-in-out infinite; }
+  }
+
+  /* ---------- 홈 · 루틴: 2단 (장면 | 카드) ---------- */
+  .screen--home.is-active,
+  .screen--routine.is-active {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 400px;
+    grid-template-areas: "hero side";
+    column-gap: 40px;
+    align-items: stretch;
+    padding: 72px 0 48px;
+    overflow: visible;
+  }
+  .screen--home .app-header,
+  .screen--routine .app-header { position: absolute; }
+  .screen--home .hero,
+  .screen--routine .hero {
+    grid-area: hero;
+    align-self: start;
+    margin: 0;
+    padding: 48px;
+  }
+  .screen--home .app-bottom,
+  .screen--routine .app-bottom {
+    grid-area: side;
+    align-self: center;
+    margin: 0;
+    padding: 0;
+  }
+  .screen--routine .tiles { margin-bottom: 16px; }
+
+  /* ---------- 설정: 목록 | 상세 분할 ---------- */
+  body[data-layout="split"] .main {
+    display: grid;
+    grid-template-columns: 380px minmax(0, 560px);
+    column-gap: 40px;
+    align-items: start;
+  }
+  body[data-layout="split"] .screen { min-height: 0; overflow: visible; }
+  body[data-layout="split"] .scene { display: none; }
+  body[data-layout="split"] .page { margin-top: 72px; padding: 0 0 48px; }
+  body[data-layout="split"] .screen--detail .back-btn { display: none; }
+  /* 분할 화면에서는 목록 쪽 알림 버튼 하나만 (고정 위치라 두 개가 겹쳤음, 13에서 발견) */
+  body[data-layout="split"] .screen--detail .app-header__bell { display: none; }
+  body[data-layout="split"] .screen--settings { position: sticky; top: 0; }
+  body[data-layout="split"] .screen--detail .page__title { min-height: 38px; }
+
+  /* ---------- 인증: 장면 | 폼 ---------- */
+  .screen--auth.is-active {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 400px;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "hero   body"
+      "hero   footer";
+    column-gap: 64px;
+    row-gap: 24px;
+    max-width: 1216px;
+    margin: 0 auto;
+    padding: 32px 48px;
+  }
+  .screen--auth .app-header { grid-area: header; margin: 0; }
+  .screen--auth .auth-body { display: contents; }
+  .screen--auth .auth-hero {
+    grid-area: hero;
+    align-self: start;
+    padding: 48px;
+    z-index: 1;
+  }
+  .screen--auth .auth-form {
+    grid-area: body;
+    align-self: center;
+  }
+  .screen--auth .auth-footer { grid-area: footer; height: auto; padding: 8px 0; }
+
+  /* ---------- 명상 진행: 장면을 전체 폭으로, 내용은 가운데 480px 열 (08 구성안) ---------- */
+  body[data-shell="focus"] .main { max-width: none; padding: 0; }
+  .screen--meditate .scene {
+    inset: 0;
+    height: auto;
+    overflow: hidden;
+  }
+  .screen--meditate .scene__forest {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    transform: none;
+  }
+  .screen--meditate .scene__mesh {
+    top: auto;
+    bottom: calc(100cqw * 12 / 390);
+    width: calc(100cqw * 414 / 390);
+    height: auto;
+  }
+  .screen--meditate .scene__fade {
+    top: auto;
+    bottom: 0;
+    height: calc(100cqw * 130 / 390);
+  }
+}
+
+/* ---------- 좁은 PC (1024–1279px): 열 폭 축소 ---------- */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  body[data-shell="app"] .app { grid-template-columns: 216px minmax(0, 1fr); }
+  body[data-shell="app"] .sidenav { padding-left: 12px; padding-right: 12px; }
+  .sidenav__brand span { white-space: nowrap; }
+  .main { padding: 0 32px; }
+  .screen--home.is-active,
+  .screen--routine.is-active { grid-template-columns: minmax(0, 1fr) 340px; column-gap: 32px; }
+  .screen--home .hero,
+  .screen--routine .hero { padding: 32px; }
+  body[data-layout="split"] .main { grid-template-columns: 340px minmax(0, 1fr); column-gap: 32px; }
+  .screen--auth.is-active { column-gap: 48px; }
+}

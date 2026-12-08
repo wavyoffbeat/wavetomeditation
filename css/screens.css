@@ -1,0 +1,277 @@
+/* =========================================================
+   Screens — 모바일 기준 (Figma 390×844)
+   ========================================================= */
+
+/* ---------- 공통 링크 ---------- */
+.link-muted { color: var(--foreground-inverse-secondary); }
+.link-muted:hover { color: var(--foreground-inverse-primary); }
+.link-brand { color: var(--foreground-brand-primary); }
+.link-brand:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* =========================================================
+   인증 화면 (시작 · 로그인 · 회원가입)
+   ========================================================= */
+.screen--auth.is-active {
+  gap: 24px;
+  padding: 0 24px 48px;   /* Figma: 푸터 아래 홈 인디케이터 영역 48px (12 검증에서 수정) */
+}
+.screen--auth .app-header { padding: 0; }
+.auth-hero { display: flex; flex-direction: column; gap: 12px; color: var(--foreground-inverse-primary); }
+.auth-hero__sub { color: var(--foreground-inverse-secondary); }
+.auth-body { display: flex; flex-direction: column; flex: 1 0 auto; }
+.auth-form { display: flex; flex-direction: column; }
+.auth-fields { display: flex; flex-direction: column; gap: 16px; }
+.auth-actions { display: flex; flex-direction: column; gap: 12px; }
+.auth-center { text-align: center; }
+.auth-forgot { display: flex; justify-content: flex-end; }
+.auth-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 100px;
+  flex-shrink: 0;
+}
+.auth-footer__muted { color: var(--foreground-inverse-secondary); }
+.field__error:empty { display: none; }
+
+/* 시작 */
+.scene--start { top: 140px; }
+.auth-body--start {
+  justify-content: space-between;
+  padding: 24px 0 12px;
+  min-height: 556px;
+}
+.auth-body--start .auth-hero { gap: 16px; }
+
+/* 로그인 */
+.auth-body--login { gap: 32px; padding-top: 40px; }
+.auth-body--login .auth-form { gap: 32px; }
+
+/* 회원가입 */
+.auth-body--signup { gap: 24px; padding-top: 16px; }
+.auth-body--signup .auth-form { gap: 24px; }
+
+/* =========================================================
+   앱 화면 공통 (홈 · 루틴 · 설정)
+   ========================================================= */
+.screen--app.is-active { padding-bottom: 0; }
+
+/* 앱 화면 헤더: Figma 앱 프레임은 심볼 글리프(20×25)가 25,49, 앱 이름이 52,54 (13 재측정으로 수정) */
+.screen--app .app-header { margin-top: 41px; padding-left: 18px; gap: 0; }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 23px;                 /* Pill top 190 = 인사말 2행 끝 167 + 23 */
+  margin-top: 15px;          /* 인사말 top 100 = 헤더 끝 85 + 15 */
+  padding: 0 24px;
+}
+.greeting { display: flex; flex-direction: column; gap: 5px; font-size: inherit; font-weight: inherit; }
+
+.app-bottom {
+  margin-top: auto;
+  padding: 0 24px;
+  flex-shrink: 0;
+}
+
+/* 홈 */
+.screen--home .app-bottom { padding-top: 160px; padding-bottom: 204px; }
+
+.today-card { padding: 14px 20px 18px 21px; }
+.today-card__head { display: flex; justify-content: space-between; align-items: center; }
+.today-card__meta { color: var(--foreground-neutral-secondary); }
+.today-card__body { display: flex; align-items: center; gap: 14px; margin-top: 18px; }   /* Figma: 라벨 끝 28 → 본문 46 */
+.today-card__text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.today-card__sub { color: var(--foreground-neutral-secondary); }
+
+/* 루틴 */
+.scene--routine .scene__mesh { top: calc(var(--S) * 262 / 390); }
+.screen--routine .app-bottom { padding-top: 120px; padding-bottom: 176px; }
+.tiles { display: flex; gap: 12px; margin-bottom: 12px; }
+
+.flow-card { padding: 14px 20px 10px 21px; }
+.flow-card__head { display: flex; justify-content: space-between; align-items: center; }
+.flow-card__add {
+  display: inline-flex; align-items: center; gap: 4px;
+  color: var(--foreground-brand-primary);
+  padding: 2px 0;
+}
+.flow-card__add:hover { text-decoration: underline; text-underline-offset: 3px; }
+.flow { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.flow__step { position: relative; display: flex; align-items: center; gap: 14px; }
+.flow__step + .flow__step::before {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: -14px;
+  width: 2px;
+  height: 14px;
+  background: var(--border-neutral-secondary);
+}
+.flow__text { flex: 1 1 auto; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.flow__title { display: flex; align-items: center; gap: 6px; font-size: 15px; }
+.flow__live { width: 10px; height: 10px; }
+.flow__sub { color: var(--foreground-neutral-secondary); }
+.flow__time { color: var(--foreground-neutral-primary); white-space: nowrap; }
+.flow__step.is-next .flow__title,
+.flow__step.is-next .flow__sub,
+.flow__step.is-next .flow__time { color: var(--foreground-neutral-disabled); }
+
+/* 설정 · 상세 */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 15px;          /* 헤더 위치 수정(13)에 맞춰 8 → 15, 소개 top 100 유지 */
+  padding: 0 24px 176px;
+}
+.page--detail { gap: 20px; margin-top: 11px; }   /* 4 → 11, 소개 top 96 유지 */
+.page--gap16 { gap: 16px; }
+.page__intro { display: flex; flex-direction: column; gap: 10px; }
+.page--detail .page__intro { gap: 8px; }
+.page__title { display: flex; align-items: center; gap: 8px; }
+.page__desc { color: var(--foreground-inverse-tertiary); }
+.page__cards { display: flex; flex-direction: column; gap: 12px; }
+.back-btn--sm { width: 28px; height: 36px; border-radius: 10px; }
+
+.card-group .card__label { margin-bottom: 0; }
+.card-block--8 { gap: 8px; }
+.card-note { color: var(--foreground-neutral-secondary); }
+.card-note--para { line-height: 20px; }
+
+.logout {
+  align-self: center;
+  padding: 8px 12px;
+  color: var(--foreground-inverse-secondary);
+  border-radius: 12px;
+}
+.logout:hover { color: var(--foreground-inverse-primary); background: var(--surface-glass-primary); }
+
+/* 알림 시간 */
+.time-display { display: flex; align-items: center; gap: 10px; color: var(--foreground-neutral-primary); }
+.time-display > :first-child { flex: 1 1 auto; }
+.time-display__clock { font-variant-numeric: tabular-nums; }
+.time-selects { display: flex; gap: 12px; }
+.time-selects .select { flex: 1 1 0; min-width: 0; }
+
+/* 배경 사운드 */
+.sound-list .radio-row { color: var(--foreground-neutral-primary); }
+.volume-head { display: flex; align-items: center; gap: 10px; min-height: 36px; }
+.volume-head label { flex: 1 1 auto; }
+
+/* 도움말 */
+.faq__item { display: flex; flex-direction: column; gap: 8px; }
+.faq__item + .faq__item { border-top: 1px solid var(--border-neutral-subtle); padding-top: 8px; }
+
+/* 앱 정보 */
+.about-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 20px 20px;
+  text-align: center;
+  color: var(--foreground-inverse-primary);
+}
+.about-brand img { width: 44px; height: 53px; margin-bottom: -8px; }
+.about-list { display: flex; flex-direction: column; }
+.row--36 { min-height: 36px; }
+.about-list .row + .row { margin-top: 12px; padding-top: 12px; min-height: 49px; }
+.about-foot { text-align: center; color: var(--foreground-inverse-tertiary); }
+
+/* =========================================================
+   Toast (토큰 조합으로 임의 정의)
+   ========================================================= */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 168px;
+  z-index: 30;
+  max-width: calc(100% - 48px);
+  padding: 10px 16px;
+  border: 1px solid var(--border-glass-primary);
+  border-radius: 16px;
+  background: var(--surface-inverse-primary);
+  color: var(--foreground-inverse-primary);
+  transform: translate(-50%, 8px);
+  opacity: 0;
+  transition: opacity .2s, transform .2s;
+  pointer-events: none;
+  text-align: center;
+}
+.toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+body[data-shell="auth"] .toast { bottom: 40px; }
+
+/* 탭바는 앱 화면에서만 (명상 진행 = 집중 모드에서도 숨김) */
+body[data-shell="auth"] .tabbar,
+body[data-shell="focus"] .tabbar { display: none; }
+body[data-shell="focus"] .toast { bottom: 40px; }
+
+/* =========================================================
+   명상 진행 (Figma 시안 없음 — 08 구성안, 토큰·텍스트 스타일만 사용)
+   ========================================================= */
+.screen--meditate { --breath: 0; }   /* 0 = 내쉰 상태, 1 = 들이쉰 상태 (JS가 갱신, 장면 메시와 호흡 원이 같이 씀) */
+.screen--meditate.is-active {
+  /* 내용 열은 최대 432px(+좌우 24px = 480px)로 가운데 — 모바일·태블릿·PC 공통 */
+  padding: 0 max(24px, calc((100% - 432px) / 2)) 24px;
+}
+.med-header { padding: 0; }
+.med-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 8px;
+  color: var(--foreground-inverse-primary);
+}
+.med-hero .pill { margin-bottom: 4px; }
+.med-hero__sub { color: var(--foreground-inverse-secondary); }
+
+/* 호흡 원: 면 Surface/Glass, 선 Border/Glass, 가운데 빛 Status/Active */
+.breath {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 240px;
+  padding: 16px 0;
+}
+.breath[hidden] { display: none; }
+.breath__circle {
+  display: grid;
+  place-items: center;
+  width: 168px;
+  height: 168px;
+  border: 1px solid var(--border-glass-primary);
+  border-radius: 50%;
+  background: var(--surface-glass-primary);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  transform: scale(calc(.72 + .28 * var(--breath)));
+  will-change: transform;
+}
+.breath__core {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid var(--border-glass-primary);
+  background: var(--surface-glass-primary);
+  box-shadow: 0 0 calc(12px + 20px * var(--breath)) var(--status-active-primary);
+}
+.breath__label { color: var(--foreground-inverse-primary); }
+
+/* 메시도 같은 호흡 값으로 움직임 (기본 8초 반복 애니메이션 대신) */
+.scene--meditate { top: 140px; }
+.scene--meditate .scene__mesh {
+  animation: none;
+  transform: translateX(-50%) scaleY(calc(1 + .08 * var(--breath, 0)));
+}
+
+.med-bottom { display: flex; flex-direction: column; gap: 24px; margin-top: auto; padding-top: 24px; }
+.med-timer { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.med-timer__clock { color: var(--foreground-inverse-primary); font-variant-numeric: tabular-nums; }
+.med-timer__meta { color: var(--foreground-inverse-tertiary); }
+.med-actions { display: flex; flex-direction: column; gap: 4px; }

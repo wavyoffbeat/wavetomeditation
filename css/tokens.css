@@ -1,0 +1,100 @@
+/* =========================================================
+   Wave To Meditate — Design Tokens (DESIGN.md 기준)
+   Atomic(--palette-*)은 Semantic이 참조하는 원재료입니다.
+   화면·컴포넌트 CSS에서는 Semantic 토큰만 씁니다.
+   ========================================================= */
+:root {
+  /* ---------- Atomic (화면에서 직접 쓰지 않음) ---------- */
+  --palette-navy-600: #0F4457;
+  --palette-navy-700: #12324A;
+  --palette-navy-750: #0C2C44;
+  --palette-navy-800: #102C40;
+  --palette-navy-900: #0A1E33;
+  --palette-teal-400: #2FD3D8;
+  --palette-teal-500: #19C6D1;
+  --palette-purple-500: #7C6CF0;
+  --palette-green-500: #3DDC84;
+  --palette-yellow-500: #FFF600;
+  --palette-slate-25: #F1F4F8;
+  --palette-slate-50: #EAF0F3;
+  --palette-slate-100: #E8EEF3;
+  --palette-slate-200: #D5DEE6;
+  --palette-slate-250: #CCD8DF;
+  --palette-slate-300: #C0D8E0;
+  --palette-slate-350: #C2CDDD;
+  --palette-slate-500: #7FA3B8;
+  --palette-slate-550: #8A99A8;
+  --palette-slate-600: #7C929F;
+  --palette-slate-700: #6B7C8C;
+  --palette-gray-400: #B9B9B9;
+  --palette-gray-500: #A2A4A7;
+  --palette-gray-600: #6A6E72;
+  --palette-white: #FFFFFF;
+  --palette-white-a65: #FFFFFFA6;
+  --palette-white-a16: #FFFFFF29;
+  --palette-white-a10: #FFFFFF1A;
+  --palette-black: #000000;
+  --logo1: #7FE7EA;
+
+  /* ---------- Semantic: Surface ---------- */
+  --surface-neutral-primary: var(--palette-white);
+  --surface-neutral-secondary: var(--palette-slate-100);
+  --surface-neutral-tertiary: var(--palette-slate-25);
+  --surface-neutral-strong: var(--palette-gray-600);
+  --surface-neutral-disabled: var(--palette-slate-250);
+  --surface-brand-primary: var(--palette-teal-500);
+  --surface-glass-primary: var(--palette-white-a10);
+  --surface-inverse-primary: var(--palette-navy-800);
+
+  /* ---------- Semantic: Foreground ---------- */
+  --foreground-neutral-primary: var(--palette-navy-700);
+  --foreground-neutral-secondary: var(--palette-slate-700);
+  --foreground-neutral-tertiary: var(--palette-gray-500);
+  --foreground-neutral-disabled: var(--palette-slate-550);
+  --foreground-inverse-primary: var(--palette-white);
+  --foreground-inverse-secondary: var(--palette-white-a65);
+  --foreground-inverse-tertiary: var(--palette-slate-300);
+  --foreground-accent-primary: var(--palette-purple-500);
+  --foreground-brand-primary: var(--palette-teal-500);
+
+  /* ---------- Semantic: Icon ---------- */
+  --icon-inverse-primary: var(--palette-white);
+  --icon-inverse-inactive: var(--palette-slate-500);
+  --icon-brand-primary: var(--palette-teal-400);
+  --icon-brand-secondary: var(--palette-teal-500);
+  --icon-neutral-secondary: var(--palette-slate-600);
+  --icon-neutral-disabled: var(--palette-gray-400);
+  --icon-neutral-onstrong: var(--palette-slate-25);
+
+  /* ---------- Semantic: Border ---------- */
+  --border-glass-primary: var(--palette-white-a16);
+  --border-neutral-primary: var(--palette-slate-350);
+  --border-neutral-secondary: var(--palette-slate-200);
+  --border-neutral-subtle: var(--palette-slate-50);
+  --border-neutral-strong: var(--palette-slate-350);
+  --border-inverse-primary: var(--palette-white);
+
+  /* ---------- Semantic: Status ---------- */
+  --status-active-primary: var(--palette-teal-400);
+  --status-live-primary: var(--palette-green-500);
+
+  /* ---------- Semantic: window (화면 배경 그라데이션 전용) / logo ---------- */
+  --window-600: var(--palette-navy-600);
+  --window-750: var(--palette-navy-750);
+  --window-900: var(--palette-navy-900);
+  --logo: var(--logo1);
+
+  /* ---------- Typography ---------- */
+  --font-family: "Noto Sans KR", sans-serif;
+  /* title/t1, head/h1·h2, inside/i1~i4, button/b1~b3 → base.css의 .t-* 클래스 */
+
+  /* ---------- Spacing / Radius (버튼 전용) ---------- */
+  --spacing-button-inset-large: 24px;
+  --spacing-button-inset-small: 14px;
+  --spacing-button-gap: 4px;
+  --radius-button-large: 20px;
+  --radius-button-small: 16px;
+
+  /* ---------- Effect (Figma 효과 스타일, DESIGN.md에는 없음) ---------- */
+  --elevation-raised-small: 0 1px 3px #00000038;  /* Elevation/Raised/Small — Toggle 손잡이 */
+}

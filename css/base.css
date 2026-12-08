@@ -1,0 +1,72 @@
+/* =========================================================
+   Base — reset, typography, app shell
+   ========================================================= */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: var(--font-family);
+  line-height: 1.2;             /* Figma AUTO 실측값 (글자 상자 = 글자 크기 × 약 1.2). 13 L-1에서 normal → 1.2 */
+  letter-spacing: 0;
+  color: var(--foreground-inverse-primary);
+  background: linear-gradient(180deg, var(--window-600) 0%, var(--window-750) 55%, var(--window-900) 100%) fixed;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+ul { list-style: none; margin: 0; padding: 0; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; margin: -1px; padding: 0; border: 0;
+}
+
+/* 키보드 포커스 (토큰에 없어 임의 결정: Border/Inverse/Primary 2px) */
+:focus-visible {
+  outline: 2px solid var(--border-inverse-primary);
+  outline-offset: 2px;
+}
+.card :focus-visible { outline-color: var(--surface-brand-primary); }
+
+/* ---------- Typography (DESIGN.md 텍스트 스타일) ---------- */
+.t-t1 { font-size: 14px; font-weight: 700; }  /* title/t1  앱 이름 */
+.t-h1 { font-size: 26px; font-weight: 400; }  /* head/h1 */
+.t-h2 { font-size: 26px; font-weight: 700; }  /* head/h2 */
+.t-i1 { font-size: 15px; font-weight: 700; }  /* inside/i1 */
+.t-i2 { font-size: 12px; font-weight: 500; }  /* inside/i2 */
+.t-i3 { font-size: 11px; font-weight: 400; }  /* inside/i3 */
+.t-i4 { font-size: 16px; font-weight: 700; }  /* inside/i4 */
+.t-b1 { font-size: 11px; font-weight: 400; }  /* button/b1 */
+.t-b2 { font-size: 14px; font-weight: 700; }  /* button/b2 */
+.t-b3 { font-size: 15px; font-weight: 700; }  /* button/b3 */
+
+/* ---------- App shell ---------- */
+.app {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.screen {
+  position: relative;
+  display: none;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+}
+.screen.is-active { display: flex; flex-direction: column; }
+
+/* 화면 내용은 배경(scene) 위에 */
+.screen > :not(.scene) { position: relative; z-index: 1; }
