@@ -29,7 +29,7 @@ Figma 시안(`WFMv2`, node `2056:943`)을 HTML/CSS/JS로 구현하는 과정을 
 | 11 | 실제 웹 구현 (명상 진행 화면) | 구현 | [prompt](prompts/11-web-implementation.md) | [report](reports/11-web-implementation.md) | ⏳ 검토 대기 |
 | 12 | 요구사항 대비 검증 | 검증 | [prompt](prompts/12-verification.md) | [report](reports/12-verification.md) | ✅ L-1 승인 → 13 |
 | 13 | L-1 행간 적용 · 재검증 | 수정·검증 | [prompt](prompts/13-line-height.md) | [report](reports/13-line-height.md) | ✅ 완료 (38/38) |
-| 14 | GitHub 업로드 (`html-implementation` 브랜치) | 배포 준비 | [prompt](prompts/14-github-upload.md) | [report](reports/14-github-upload.md) | ⏳ 변경 목록 승인 대기 |
+| 14 | GitHub 업로드 (`html-implementation` 브랜치) | 배포 | [prompt](prompts/14-github-upload.md) | [report](reports/14-github-upload.md) | ✅ Push 완료 `99dae39` |
 
 ## 파일
 
@@ -112,7 +112,7 @@ docs/ai-workflow/
 7. ~~검증 1차~~ ✅ (12) — PASS 27 · FAIL 1 · WARNING 4 · NOT TESTED 4 · N/A 3
 8. ~~L-1 행간 변경~~ ✅ (13)
 9. NOT TESTED 항목(스크린리더, Safari·Firefox, 실제 기기, 10분 정속) 확인 방법 결정.
-10. **GitHub 업로드** — `html-implementation` 새 브랜치 (14). ← **다음: Git 설치 · 변경 목록 승인 대기**
+10. ~~GitHub 업로드~~ ✅ `html-implementation` 브랜치, 커밋 `99dae39` (14). https://github.com/wavyoffbeat/wavetomeditation/tree/html-implementation
 
 실행 주소: **http://localhost:5173/** (`.claude/launch.json`의 `static` 또는 `powershell -NoProfile -ExecutionPolicy Bypass -File tools/serve.ps1`)
 
